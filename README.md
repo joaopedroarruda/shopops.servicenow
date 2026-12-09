@@ -1,42 +1,110 @@
-# ShopOps — Projeto Prático de ITSM & CMDB no ServiceNow
+# ShopOps - ServiceNow
 
-Implementação prática de uma operação fictícia de e-commerce (**ShopOps**) no ServiceNow, estruturada seguindo boas práticas de **ITSM**, **CSDM** e governança de ambiente antes da construção de automações operacionais.
+Projeto de estudo em ServiceNow: um cenário fictício de e-commerce (ShopOps)
+modelado do zero, começando por serviços e dependências no CMDB antes de
+tratar incidentes.
 
-## Ambiente e Governança
-* **Versão da Instância:** ServiceNow Australia (Patch 7) — Personal Developer Instance (PDI)
-* **Escopo:** Global
-* **Update Set (Fase TI-1):** `ShopOps - TI - 1 - Base` (*Complete*)
-* **Plugins Base Ativos:** Incident Management, Problem Management, Change Management, Knowledge Management e CMDB (ativos nativamente na instância).
+Este é um ambiente de laboratório (PDI), não de produção.
 
----
+## Fase TI-1: base
 
-## Fase TI-1: Fundação, Acessos e Modelagem CMDB
+### Ambiente
 
-### 1. Estrutura Organizacional e RBAC (`sys_user_group` / `sys_user`)
-Configuração de 4 grupos funcionais e 4 personas para validação de filas, visibilidade e aprovações:
+- ServiceNow PDI, versão Australia, patch 7
+- Update set: `ShopOps - TI - 1 - Base` (escopo Global)
+- Plugins ativos: Incident, Problem, Change, Knowledge e CMDB
 
-| Grupo | Persona de Teste | Papéis (`sys_user_has_role`) | Responsabilidade |
-| :--- | :--- | :--- | :--- |
-| `Central de Serviços TI` | `ana.central` | `itil` | Triagem inicial e atendimento N1 |
-| `TI - Aplicações` | `bruno.apps` | `itil` | Sustentação de sistemas e serviços de negócio |
-| `TI - Infraestrutura` | `carla.infra` | `itil` | Infraestrutura e serviços de mensageria/rede |
-| `CAB` | `diego.cab` | `change_manager`, `itil` | Avaliação e aprovação de mudanças |
+### Grupos
 
-* **Decisão Técnica (RBAC):** Durante os testes com *Impersonate*, validou-se a necessidade de atribuir o papel `itil` em conjunto com `change_manager` ao perfil `diego.cab` para garantir visibilidade completa sobre incidentes vinculados a requisições de mudança.
-* **Nota de Governança (Dados vs. Metadados):** Como a Fase TI-1 envolveu exclusivamente a criação de registos operacionais (utilizadores, grupos, CIs e relacionamentos), o Update Set `ShopOps - TI - 1 - Base` foi encerrado sem *Customer Updates*. A reprodutibilidade do ambiente é garantida pelo script idempotente em `scripts/ti/` e pela documentação externa de acessos.
+- Central de Serviços TI
+- TI - Aplicações
+- TI - Infraestrutura
+- CAB (Change Advisory Board)
 
-### 2. Modelagem de Serviços e CIs (CMDB / CSDM)
-Separação entre a camada de negócio e os componentes técnicos que a sustentam:
+### Usuários de teste
 
-* **Camada de Serviços (`cmdb_ci_service` / `cmdb_ci_service_business`):**
-  * `ShopOps - Loja Virtual` (*Service* | Criticidade: `1 - most critical` | Suporte: `TI - Aplicações`)
-  * `ShopOps - Pagamentos` (*Business Service* | Criticidade: `1 - most critical` | Suporte: `TI - Aplicações`)
-  * `ShopOps - Logística` (*Service* | Criticidade: `2 - somewhat critical` | Suporte: `TI - Aplicações`)
-  * `ShopOps - Atendimento` (*Business Service* | Criticidade: `2 - somewhat critical` | Suporte: `TI - Aplicações`) — criado manualmente após a carga inicial para eliminar CIs órfãos.
-* **Camada de Aplicações (`cmdb_ci_appl`):**
-  * `Gateway de Pagamento (mock)`, `Sistema de Estoque (ERP)`, `API de Rastreio`, `E-mail Transacional` e `Painel do SAC`.
+| Usuário | Grupo | Papéis |
+|---|---|---|
+| ana.central | Central de Serviços TI | itil |
+| bruno.apps | TI - Aplicações | itil |
+| carla.infra | TI - Infraestrutura | itil |
+| diego.cab | CAB | change_manager + itil |
 
-### 3. Automação de Carga e Relacionamentos (`cmdb_rel_ci`)
-* Carga automatizada via **Scripts - Background** (`scripts/ti/script-11-1-cmdb-seed.js`) utilizando `GlideRecord` com função idempotente (`ensure`) para evitar duplicidade de CIs.
-* Mapeamento de **7 relacionamentos** do tipo `Depends on::Used by` refletindo a análise de impacto em múltiplos níveis (evidências da *Dependency View* disponíveis em `docs/ti/`).
-* **Melhoria Planejada (TI-2):** Padronizar as classes de `ShopOps - Loja Virtual` e `ShopOps - Logística` para `Business Service` (`cmdb_ci_service_business`), alinhando toda a camada de negócio criada via script aos registos criados manualmente.
+As senhas não são versionadas neste repositório.
+
+**Decisão sobre o diego.cab:** com apenas `change_manager`, ele via mudanças
+mas não incidentes. Por isso recebeu também o papel `itil`. Validado com
+Impersonate.
+
+### CMDB
+
+**Serviços (4)**, todos com Service classification = Business Service e
+Support group = TI - Aplicações:
+
+| Serviço | Business criticality |
+|---|---|
+| ShopOps - Loja Virtual | 1 - most critical |
+| ShopOps - Pagamentos | 1 - most critical |
+| ShopOps - Logística | 2 - somewhat critical |
+| ShopOps - Atendimento ao Cliente | 2 - somewhat critical |
+
+**Aplicações (5):** Gateway de Pagamento (mock), Sistema de Estoque (ERP),
+API de Rastreio, E-mail Transacional e Painel do SAC.
+
+**Relações (7)**, todas do tipo `Depends on::Used by`:
+
+| Parent (serviço) | Child |
+|---|---|
+| Loja Virtual | Pagamentos |
+| Loja Virtual | Sistema de Estoque (ERP) |
+| Loja Virtual | E-mail Transacional |
+| Pagamentos | Gateway de Pagamento (mock) |
+| Logística | Sistema de Estoque (ERP) |
+| Logística | API de Rastreio |
+| Atendimento ao Cliente | Painel do SAC |
+
+O Sistema de Estoque (ERP) sustenta dois serviços (Loja Virtual e Logística).
+
+### Como foi criado
+
+- Grupos e usuários: criados manualmente.
+- `ShopOps - Pagamentos` e `Gateway de Pagamento (mock)`: criados
+  manualmente, antes do script.
+- Script [`scripts/ti/11-1-shopops-cmdb-seed.js`](scripts/ti/11-1-shopops-cmdb-seed.js):
+  cria os demais serviços e aplicações (`ensure()` não duplica CIs) e 6 relações.
+- `ShopOps - Atendimento ao Cliente` e sua relação com o Painel do SAC:
+  criados manualmente, depois do script.
+- Business criticality e Support group dos serviços: preenchidos manualmente.
+
+**Atenção:** o script não verifica duplicidade de relações (`depends()`).
+Não deve ser reexecutado sem remover antes as relações existentes.
+
+### Governança
+
+O update set `ShopOps - TI - 1 - Base` não registrou Customer Updates, pois a
+fase envolveu apenas carga de dados, que update sets não capturam. Por isso a
+reprodução depende do script e desta documentação. Veja
+[`docs/update-sets`](docs/update-sets/README.md).
+
+### Evidências
+
+**Dependency View: Loja Virtual**
+
+![Dependency View da Loja Virtual](docs/ti/01-dependency-view-loja-virtual.png)
+
+**Dependency View: Sistema de Estoque (ERP)**
+
+![Dependency View do ERP](docs/ti/02-dependency-view-erp.png)
+
+**Relações no CMDB (7)**
+
+![Relações em cmdb_rel_ci](docs/ti/03-relacoes-cmdb-rel-ci.png)
+
+**Serviços com criticidade e grupo de suporte**
+
+![Serviços](docs/ti/04-servicos-criticidade-grupo.png)
+
+### Melhorias para a TI-2
+
+- Preencher Support group nas aplicações.
+- Conferir a coluna Class (`sys_class_name`) dos serviços e uniformizar, se necessário.
