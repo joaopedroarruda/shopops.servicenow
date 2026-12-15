@@ -108,3 +108,85 @@ reprodução depende do script e desta documentação. Veja
 
 - Preencher Support group nas aplicações.
 - Conferir a coluna Class (`sys_class_name`) dos serviços e uniformizar, se necessário.
+
+## Fase TI-2: Incident (parte 1, em andamento)
+
+Incidentes da loja virtual passam a ser tratados automaticamente: serviço
+crítico sobe o Impact para High, e o chamado cai no grupo de TI certo.
+
+### Ambiente
+
+- Update set: `TI-2.1 - Incident config` (escopo Global), com 9 Customer
+  Updates. XML em [`docs/update-sets`](docs/update-sets/).
+
+### O que já funciona
+
+- Categorias e subcategorias personalizadas no Incident.
+- Business Rule `TI-2.1 Elevar Impact de CI crítico` (before, Insert e Update,
+  filtro "Configuration item is not empty"): se o CI estiver na lista de CIs
+  críticos, o Impact vai para 1 - High e o usuário vê uma mensagem. Script em
+  [`scripts/ti/br_elevar_impact_ci_critico.js`](scripts/ti/br_elevar_impact_ci_critico.js).
+- System Property `shopops.critical_cis` com a lista de CIs críticos
+  (Gateway de Pagamento (mock) e ShopOps - Loja Virtual).
+- Assignment Rules por categoria (só atuam com o Assignment group vazio):
+
+| Grupo | Categorias |
+|---|---|
+| TI - Aplicações | Loja Virtual, Pagamentos, Logística, Atendimento ao Cliente |
+| TI - Infraestrutura | Comunicação |
+| (sem regra) | Outros: triagem manual |
+
+### Decisões técnicas
+
+- A lista de CIs críticos fica numa System Property, e não no código, para o
+  gestor alterar sem mexer em script.
+- O script usa `trim()` em cada nome, para tolerar espaços depois da vírgula
+  na property.
+- A regra só eleva o Impact, nunca rebaixa. Assim não desfaz um ajuste manual
+  para pior.
+- Assignment Rule em vez de Flow Designer: é uma atribuição direta por
+  categoria. Flow fica para processos com várias etapas.
+- Logística agrupa Estoque e Rastreio. Foi para TI - Aplicações porque a
+  maioria das subcategorias é de Estoque. Revisar na v0.1.
+- Incidente sem categoria vai para o Service Desk, por uma regra padrão do
+  ServiceNow.
+- Apagar versus desativar: a preferência é desativar (`active = false`), que
+  preserva o histórico e permite voltar atrás.
+
+### Evidências
+
+**Gateway com Impact elevado para High**
+
+![Gateway com Impact 1](docs/ti/ti2_01_gateway_impact_high.png)
+
+**Pagamentos atribuído a TI - Aplicações**
+
+![Pagamentos](docs/ti/ti2_02_pagamentos_ti_aplicacoes.png)
+
+**Comunicação atribuído a TI - Infraestrutura**
+
+![Comunicação](docs/ti/ti2_03_comunicacao_ti_infraestrutura.png)
+
+**System Property**
+
+![Property](docs/ti/ti2_04_property_critical_cis.png)
+
+**Business Rule**
+
+![Business Rule](docs/ti/ti2_05_business_rule_script.png)
+
+### Lições aprendidas
+
+- O PDI caiu uma vez e a Business Rule foi perdida. Agora confirmo o update
+  set Current e exporto o XML a cada passo.
+- Um espaço depois da vírgula na property pode quebrar a comparação do nome
+  do CI.
+
+### Pendências
+
+- Na v0.1, renomear a property para `x_seunome_shopops.critical_cis` (e trocar
+  o nome no script) quando o scoped app existir.
+- Os campos `affected_order` e `related_case` ficaram adiados até as tabelas
+  da v0.1 existirem.
+- Falta nesta release: SLA, UI Policy, Client Script, UI Action (Escalar como
+  crítico), notificação, teste com Impersonate e tag.
