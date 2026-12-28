@@ -1,0 +1,1134 @@
+<?xml version="1.0" encoding="UTF-8"?><unload unload_date="2026-12-28 00:03:28">
+<sys_remote_update_set action="INSERT_OR_UPDATE">
+<application display_value="Global">global</application>
+<application_name>Global</application_name>
+<application_scope>global</application_scope>
+<application_version/>
+<collisions/>
+<commit_date/>
+<deleted/>
+<description/>
+<inserted/>
+<name>TI-2.1 - Incident config</name>
+<origin_sys_id/>
+<parent display_value=""/>
+<release_date/>
+<remote_base_update_set display_value=""/>
+<remote_parent_id/>
+<remote_sys_id>b9657dd22fc153104deb577a6fa4e35c</remote_sys_id>
+<state>loaded</state>
+<summary/>
+<sys_class_name>sys_remote_update_set</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>e67547672fd5db504deb577a6fa4e34e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<update_set display_value=""/>
+<update_source display_value=""/>
+<updated/>
+</sys_remote_update_set>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>contract_sla_45b79fbc2f911b104deb577a6fa4e37a</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="contract_sla"><contract_sla action="INSERT_OR_UPDATE"><active>true</active><adv_condition_type>none</adv_condition_type><cancel_condition table="incident">priority!=1^EQ<item display_value="1 - Critical" endquery="false" field="priority" goto="false" newquery="false" operator="!=" or="false" value="1"/><item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/></cancel_condition><collection>incident</collection><condition_class/><duration>1970-01-01 00:15:00</duration><duration_type/><enable_logging>false</enable_logging><flow display_value="Default SLA flow">828f267973333300e289235f04f6a7a3</flow><name>ShopOps P1 - Resposta</name><pause_condition/><relative_duration_works_on>Task record</relative_duration_works_on><reset_action>cancel</reset_action><reset_condition/><resume_condition/><retroactive>false</retroactive><retroactive_pause>true</retroactive_pause><schedule/><schedule_source>no_schedule</schedule_source><schedule_source_field/><set_start_to/><start_condition table="incident">priority=1^active=true^u_critical_service=true^EQ<item display_value="1 - Critical" endquery="false" field="priority" goto="false" newquery="false" operator="=" or="false" value="1"/><item endquery="false" field="active" goto="false" newquery="false" operator="=" or="false" value="true"/><item endquery="false" field="u_critical_service" goto="false" newquery="false" operator="=" or="false" value="true"/><item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/></start_condition><stop_condition table="incident">state=2^ORstate=6^ORstate=7^ORassigned_toISNOTEMPTY^EQ<item display_value="In Progress" endquery="false" field="state" goto="false" newquery="false" operator="=" or="false" value="2"/><item display_value="Resolved" endquery="false" field="state" goto="false" newquery="false" operator="=" or="true" value="6"/><item display_value="Closed" endquery="false" field="state" goto="false" newquery="false" operator="=" or="true" value="7"/><item endquery="false" field="assigned_to" goto="false" newquery="false" operator="ISNOTEMPTY" or="true" value=""/><item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/></stop_condition><sys_class_name>contract_sla</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-19 12:22:03</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>45b79fbc2f911b104deb577a6fa4e37a</sys_id><sys_mod_count>1</sys_mod_count><sys_name>ShopOps P1 - Resposta</sys_name><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>contract_sla_45b79fbc2f911b104deb577a6fa4e37a</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-23 11:12:14</sys_updated_on><target>response</target><timezone/><timezone_source>task.caller_id.time_zone</timezone_source><type>SLA</type><vendor/><when_to_cancel>on_condition</when_to_cancel><when_to_resume>on_condition</when_to_resume><workflow/></contract_sla><sys_translated_text action="delete_multiple" query="documentkey=45b79fbc2f911b104deb577a6fa4e37a"/></record_update>]]></payload>
+<payload_hash>-100036969</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>227547672fd5db504deb577a6fa4e34f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2a29a0b420000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>ShopOps P1 - Resposta</target_name>
+<type>SLA Definition</type>
+<update_domain>global</update_domain>
+<update_guid>1a9e6f822bd153508f150963c0ebc50f</update_guid>
+<update_guid_history>1a9e6f822bd153508f150963c0ebc50f:-100036969,c2381bbc78d11b10fd0566d08bf6db1e:-1045952238</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sysrule_assignment_ff2095c62f5113504deb577a6fa4e3eb</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sysrule_assignment"><sysrule_assignment action="INSERT_OR_UPDATE"><active>true</active><condition table="incident">category=pagamentos^EQ<item display_value="Pagamentos" endquery="false" field="category" goto="false" newquery="false" operator="=" or="false" value="pagamentos"/><item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/></condition><description/><group display_value="TI - Aplicações " name="TI - Aplicações ">a3fe4d292f09d3904deb577a6fa4e358</group><match_conditions>ALL</match_conditions><name>TI-2.1 Pagamentos </name><order>100</order><script>/**&#13;
+* Example:&#13;
+* The following script requires personalizing the instance to add the Malware category and the Security assignment group.&#13;
+* if (current.category == "Hardware")&#13;
+*    current.assignment_group.setDisplayValue("Hardware"); &#13;
+* else if (current.category == "Software")&#13;
+*    current.assignment_group.setDisplayValue("Software");&#13;
+* else if (current.category == "Malware")&#13;
+*    current.assignment_group.setDisplayValue("Security");	&#13;
+*&#13;
+* Another Example:&#13;
+* Release Planning Example, which assigns the last person assigned to a release to the current release.&#13;
+* current.release.product.service.assigned_to;&#13;
+*/</script><sys_class_name>sysrule_assignment</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-22 23:40:49</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>ff2095c62f5113504deb577a6fa4e3eb</sys_id><sys_mod_count>0</sys_mod_count><sys_name>TI-2.1 Pagamentos </sys_name><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sysrule_assignment_ff2095c62f5113504deb577a6fa4e3eb</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-22 23:40:49</sys_updated_on><table>incident</table><user/></sysrule_assignment></record_update>]]></payload>
+<payload_hash>125981544</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>227547672fd5db504deb577a6fa4e353</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2a02109170000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>TI-2.1 Pagamentos </target_name>
+<type>Assignment Rule</type>
+<update_domain>global</update_domain>
+<update_guid>de50d9c60f51135017037cf1ccf92694</update_guid>
+<update_guid_history>de50d9c60f51135017037cf1ccf92694:125981544</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_action_7e8654bd2f9d5f104deb577a6fa4e33c</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_ui_action"&gt;&lt;sys_ui_action action="INSERT_OR_UPDATE"&gt;&lt;action_name&gt;escalar_critico&lt;/action_name&gt;&lt;active&gt;true&lt;/active&gt;&lt;client&gt;false&lt;/client&gt;&lt;client_script_v2&gt;&lt;![CDATA[function onClick(g_form) {
+
+}]]&gt;&lt;/client_script_v2&gt;&lt;comments/&gt;&lt;condition&gt;!current.isNewRecord() &amp;amp;&amp;amp; current.active == true &amp;amp;&amp;amp; current.priority != 1 &amp;amp;&amp;amp; gs.hasRole('itil')&lt;/condition&gt;&lt;form_action&gt;true&lt;/form_action&gt;&lt;form_button&gt;true&lt;/form_button&gt;&lt;form_button_icon/&gt;&lt;form_button_v2&gt;false&lt;/form_button_v2&gt;&lt;form_context_menu&gt;false&lt;/form_context_menu&gt;&lt;form_link&gt;false&lt;/form_link&gt;&lt;form_menu_button_v2&gt;false&lt;/form_menu_button_v2&gt;&lt;form_style/&gt;&lt;format_for_configurable_workspace&gt;false&lt;/format_for_configurable_workspace&gt;&lt;hint/&gt;&lt;isolate_script&gt;false&lt;/isolate_script&gt;&lt;list_action&gt;false&lt;/list_action&gt;&lt;list_banner_button&gt;false&lt;/list_banner_button&gt;&lt;list_button&gt;false&lt;/list_button&gt;&lt;list_button_icon/&gt;&lt;list_choice&gt;false&lt;/list_choice&gt;&lt;list_context_menu&gt;false&lt;/list_context_menu&gt;&lt;list_link&gt;false&lt;/list_link&gt;&lt;list_save_with_form_button&gt;false&lt;/list_save_with_form_button&gt;&lt;list_style/&gt;&lt;messages/&gt;&lt;name&gt;Escalar como crítico&lt;/name&gt;&lt;onclick/&gt;&lt;order&gt;100&lt;/order&gt;&lt;script&gt;&lt;![CDATA[if (current.u_critical_justification.nil()) {
+    gs.addErrorMessage('Preencha a justificativa crítica antes de escalar.');
+} else {
+	
+    current.impact = 1;
+	current.urgency = 1;
+	current.u_critical_service = true;
+	current.work_notes = 'Escalado como crítico: ' + current.u_critical_justification;
+	current.update();
+}
+
+action.setRedirectURL(current);]]&gt;&lt;/script&gt;&lt;show_form_icon_only&gt;false&lt;/show_form_icon_only&gt;&lt;show_insert&gt;false&lt;/show_insert&gt;&lt;show_list_icon_only&gt;false&lt;/show_list_icon_only&gt;&lt;show_multiple_update&gt;false&lt;/show_multiple_update&gt;&lt;show_query&gt;false&lt;/show_query&gt;&lt;show_update&gt;true&lt;/show_update&gt;&lt;sys_class_name&gt;sys_ui_action&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-22 01:05:29&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;7e8654bd2f9d5f104deb577a6fa4e33c&lt;/sys_id&gt;&lt;sys_mod_count&gt;4&lt;/sys_mod_count&gt;&lt;sys_name&gt;Escalar como crítico&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ui_action_7e8654bd2f9d5f104deb577a6fa4e33c&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-27 22:52:54&lt;/sys_updated_on&gt;&lt;table&gt;incident&lt;/table&gt;&lt;ui11_compatible&gt;true&lt;/ui11_compatible&gt;&lt;ui16_compatible&gt;false&lt;/ui16_compatible&gt;&lt;/sys_ui_action&gt;&lt;sys_es_latest_script action="INSERT_OR_UPDATE"&gt;&lt;id&gt;7e8654bd2f9d5f104deb577a6fa4e33c&lt;/id&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-22 01:05:28&lt;/sys_created_on&gt;&lt;sys_id&gt;2c2ad0bd2f9d5f104deb577a6fa4e3d5&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-23 00:05:34&lt;/sys_updated_on&gt;&lt;table&gt;sys_ui_action&lt;/table&gt;&lt;use_es_latest&gt;false&lt;/use_es_latest&gt;&lt;/sys_es_latest_script&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-6798361</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>227547672fd5db504deb577a6fa4e358</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2b9b4f7ec0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>Escalar como crítico</target_name>
+<type>UI Action</type>
+<update_domain>global</update_domain>
+<update_guid>41553ee7bb55db50888da219d4b513ab</update_guid>
+<update_guid_history>41553ee7bb55db50888da219d4b513ab:-6798361,66ea6667c515db5066084b065245cd7f:606617842,bd70ecfd9add5f10e32a8e3e577bf6c1:-1729797089,73fd14f982dd5f105c873dd11341c666:-2080140068,b02a1835a5dd5f10616d54732d2a51d9:-1341591739</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_incident_u_affected_order</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="u_affected_order" table="incident"><active>true</active><array>false</array><attributes>edge_encryption_enabled=true</attributes><audit>false</audit><calculation/><choice/><choice_field/><choice_table/><column_label>Pedido afetado</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>u_affected_order</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="Reference">reference</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>incident</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference display_value="" name="x_2073319_shopops_pedido">x_2073319_shopops_pedido</reference><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-23 11:56:27</sys_created_on><sys_id>0eb8bf462f1553504deb577a6fa4e316</sys_id><sys_name>Pedido afetado</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_dictionary_incident_u_affected_order</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-25 14:30:44</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>-1361540591</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>267547672fd5db504deb577a6fa4e354</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2ad9c7f620000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>Incident.Pedido afetado</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>613f2a7a7c1197502710561ae3f154f1</update_guid>
+<update_guid_history>613f2a7a7c1197502710561ae3f154f1:-1361540591,22097b8638155350235ca221ad586e00:1905704319,5eb8bf460c1553500b9087f72dcaf04e:-1321920912</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_policy_action_eafdf3ce2f1553504deb577a6fa4e323</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action"><sys_ui_policy_action action="INSERT_OR_UPDATE"><cleared>false</cleared><disabled>ignore</disabled><field>u_affected_order</field><field_message/><field_message_type>none</field_message_type><mandatory>true</mandatory><sys_class_name>sys_ui_policy_action</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-23 12:21:08</sys_created_on><sys_id>eafdf3ce2f1553504deb577a6fa4e323</sys_id><sys_mod_count>1</sys_mod_count><sys_name>u_affected_order</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_ui_policy_action_eafdf3ce2f1553504deb577a6fa4e323</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-24 10:53:25</sys_updated_on><table>incident</table><ui_policy display_value="ShopOps - Pedido afetado obrigatório quando for Pagamentos">7f6937c62f1553504deb577a6fa4e372</ui_policy><value/><value_action>ignore</value_action><visible>true</visible></sys_ui_policy_action><sys_translated_text action="delete_multiple" query="documentkey=eafdf3ce2f1553504deb577a6fa4e323"/></record_update>]]></payload>
+<payload_hash>841527011</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>267547672fd5db504deb577a6fa4e359</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2a7af2d330000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>u_affected_order</target_name>
+<type>UI Policy Action</type>
+<update_domain>global</update_domain>
+<update_guid>a0e338ee2e95d35027979e5123fa7324</update_guid>
+<update_guid_history>a0e338ee2e95d35027979e5123fa7324:841527011,6f5ebbcecc1553500e027b1b185b1eb3:2098306527</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sysevent_email_action_0e34e8b52f119f104deb577a6fa4e301</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sysevent_email_action"&gt;&lt;sysevent_email_action action="INSERT_OR_UPDATE"&gt;&lt;action_insert&gt;false&lt;/action_insert&gt;&lt;action_update&gt;false&lt;/action_update&gt;&lt;active&gt;true&lt;/active&gt;&lt;advanced_condition/&gt;&lt;affected_field_on_event/&gt;&lt;category display_value="Uncategorized" name="Uncategorized"&gt;c97d83137f4432005f58108c3ffa917a&lt;/category&gt;&lt;collection&gt;incident&lt;/collection&gt;&lt;condition/&gt;&lt;content_type&gt;text/html&lt;/content_type&gt;&lt;default_digest&gt;false&lt;/default_digest&gt;&lt;default_interval/&gt;&lt;description/&gt;&lt;digest_from/&gt;&lt;digest_html/&gt;&lt;digest_reply_to/&gt;&lt;digest_separator_html&gt;&lt;![CDATA[&lt;p&gt;&amp;nbsp;&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;]]&gt;&lt;/digest_separator_html&gt;&lt;digest_separator_text&gt;&lt;![CDATA[\n--------------------------------------------------------------------------------\n]]&gt;&lt;/digest_separator_text&gt;&lt;digest_subject/&gt;&lt;digest_template/&gt;&lt;digest_text/&gt;&lt;digest_type&gt;single&lt;/digest_type&gt;&lt;digestable&gt;false&lt;/digestable&gt;&lt;enable_dynamic_translation&gt;false&lt;/enable_dynamic_translation&gt;&lt;event_name&gt;shopops.incident.escalated&lt;/event_name&gt;&lt;event_parm_1&gt;false&lt;/event_parm_1&gt;&lt;event_parm_2&gt;false&lt;/event_parm_2&gt;&lt;exclude_delegates&gt;false&lt;/exclude_delegates&gt;&lt;force_delivery&gt;false&lt;/force_delivery&gt;&lt;from/&gt;&lt;generation_type&gt;event&lt;/generation_type&gt;&lt;importance/&gt;&lt;include_attachments&gt;false&lt;/include_attachments&gt;&lt;item&gt;event.parm1&lt;/item&gt;&lt;item_table/&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;message/&gt;&lt;message_html&gt;&lt;![CDATA[&lt;p&gt;Ol&amp;aacute;, equipe TI - Aplica&amp;ccedil;&amp;otilde;es,&lt;/p&gt;
+&lt;p&gt;O incidente ${number} foi escalado como cr&amp;iacute;tico.&lt;/p&gt;
+&lt;p&gt;Resumo: ${short_description}&lt;br&gt;Motivo da criticidade: ${u_critical_justification}&lt;/p&gt;
+&lt;p&gt;Pedimos que um analista assuma o incidente em at&amp;eacute; 15 minutos.&lt;/p&gt;
+&lt;p&gt;Abrir incidente: ${URI_REF}&lt;/p&gt;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;]]&gt;&lt;/message_html&gt;&lt;message_list/&gt;&lt;message_text/&gt;&lt;name&gt;ShopOps - Incidente escalado&lt;/name&gt;&lt;omit_watermark&gt;false&lt;/omit_watermark&gt;&lt;order&gt;100&lt;/order&gt;&lt;push_message_only&gt;false&lt;/push_message_only&gt;&lt;recipient_fields/&gt;&lt;recipient_groups name="TI - Aplicações "&gt;a3fe4d292f09d3904deb577a6fa4e358&lt;/recipient_groups&gt;&lt;recipient_users/&gt;&lt;reply_to/&gt;&lt;send_self&gt;true&lt;/send_self&gt;&lt;sms_alternate/&gt;&lt;style/&gt;&lt;subject&gt;Incidente ${number} escalado como crítico&lt;/subject&gt;&lt;subscribable&gt;false&lt;/subscribable&gt;&lt;sys_class_name&gt;sysevent_email_action&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-22 01:57:40&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;0e34e8b52f119f104deb577a6fa4e301&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;ShopOps - Incidente escalado&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sysevent_email_action_0e34e8b52f119f104deb577a6fa4e301&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-22 01:57:40&lt;/sys_updated_on&gt;&lt;sys_version&gt;2&lt;/sys_version&gt;&lt;template display_value="Unsubscribe and Preferences"&gt;7ed0481f3b0b2200c869c2c703efc487&lt;/template&gt;&lt;type&gt;email&lt;/type&gt;&lt;weight&gt;0&lt;/weight&gt;&lt;/sysevent_email_action&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1841213748</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>2a7547672fd5db504deb577a6fa4e350</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a29b77f8b00000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>ShopOps - Incidente escalado</target_name>
+<type>Notification</type>
+<update_domain>global</update_domain>
+<update_guid>dd16287979119f1034f3653ac02969ce</update_guid>
+<update_guid_history>dd16287979119f1034f3653ac02969ce:-1841213748</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_incident_u_critical_justification_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="u_critical_justification" label="Justificativa de criticidade " language="en" table="incident"><sys_documentation action="INSERT_OR_UPDATE"><element>u_critical_justification</element><help/><hint/><label>Justificativa de criticidade </label><language>en</language><name>incident</name><plural>Justificativa de criticidade s</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-17 00:32:13</sys_created_on><sys_id>2c922a442f5993104deb577a6fa4e3eb</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Justificativa de criticidade</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_documentation_incident_u_critical_justification_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-17 00:32:13</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>255606043</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>2a7547672fd5db504deb577a6fa4e355</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28169f0820000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>Incident.Justificativa de criticidade </target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>ec922a44c6599310bdbba7f7b4937bfa</update_guid>
+<update_guid_history>ec922a44c6599310bdbba7f7b4937bfa:255606043</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sysrule_assignment_634291ca2f5113504deb577a6fa4e3ec</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sysrule_assignment"><sysrule_assignment action="INSERT_OR_UPDATE"><active>true</active><condition table="incident">category=logistica^subcategory=rastreio_incorreto^EQ<item display_value="Logística" endquery="false" field="category" goto="false" newquery="false" operator="=" or="false" value="logistica"/><item display_value="Rastreio incorreto" endquery="false" field="subcategory" goto="false" newquery="false" operator="=" or="false" value="rastreio_incorreto"/><item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/></condition><description/><group display_value="TI - Infraestrutura " name="TI - Infraestrutura ">4d2f81692f09d3904deb577a6fa4e329</group><match_conditions>ALL</match_conditions><name>TI-2.1 Rastreio </name><order>100</order><script>/**&#13;
+* Example:&#13;
+* The following script requires personalizing the instance to add the Malware category and the Security assignment group.&#13;
+* if (current.category == "Hardware")&#13;
+*    current.assignment_group.setDisplayValue("Hardware"); &#13;
+* else if (current.category == "Software")&#13;
+*    current.assignment_group.setDisplayValue("Software");&#13;
+* else if (current.category == "Malware")&#13;
+*    current.assignment_group.setDisplayValue("Security");	&#13;
+*&#13;
+* Another Example:&#13;
+* Release Planning Example, which assigns the last person assigned to a release to the current release.&#13;
+* current.release.product.service.assigned_to;&#13;
+*/</script><sys_class_name>sysrule_assignment</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-22 23:49:54</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>634291ca2f5113504deb577a6fa4e3ec</sys_id><sys_mod_count>0</sys_mod_count><sys_name>TI-2.1 Rastreio </sys_name><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sysrule_assignment_634291ca2f5113504deb577a6fa4e3ec</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-22 23:49:54</sys_updated_on><table>incident</table><user/></sysrule_assignment></record_update>]]></payload>
+<payload_hash>173788698</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>2e7547672fd5db504deb577a6fa4e351</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2a02959490000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>TI-2.1 Rastreio </target_name>
+<type>Assignment Rule</type>
+<update_domain>global</update_domain>
+<update_guid>db6295caa25113509d215ba133703496</update_guid>
+<update_guid_history>db6295caa25113509d215ba133703496:173788698</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_9c933e272f55db504deb577a6fa4e31c</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script"&gt;&lt;sys_script action="INSERT_OR_UPDATE"&gt;&lt;abort_action&gt;false&lt;/abort_action&gt;&lt;access&gt;package_private&lt;/access&gt;&lt;action_delete&gt;false&lt;/action_delete&gt;&lt;action_insert&gt;true&lt;/action_insert&gt;&lt;action_query&gt;false&lt;/action_query&gt;&lt;action_update&gt;true&lt;/action_update&gt;&lt;active&gt;true&lt;/active&gt;&lt;add_message&gt;false&lt;/add_message&gt;&lt;advanced&gt;true&lt;/advanced&gt;&lt;change_fields&gt;false&lt;/change_fields&gt;&lt;client_callable&gt;false&lt;/client_callable&gt;&lt;collection&gt;incident&lt;/collection&gt;&lt;condition/&gt;&lt;description/&gt;&lt;execute_function&gt;false&lt;/execute_function&gt;&lt;filter_condition/&gt;&lt;is_rest&gt;false&lt;/is_rest&gt;&lt;message/&gt;&lt;name&gt;ShopOps - Evento de P1&lt;/name&gt;&lt;order&gt;100&lt;/order&gt;&lt;priority&gt;100&lt;/priority&gt;&lt;rest_method/&gt;&lt;rest_method_text/&gt;&lt;rest_service/&gt;&lt;rest_service_text/&gt;&lt;rest_variables/&gt;&lt;role_conditions/&gt;&lt;script&gt;&lt;![CDATA[(function executeRule(current, previous) {
+    if (current.priority == 1 &amp;&amp; (current.operation() == 'insert' || current.priority.changes())) {
+        gs.eventQueue('shopops.incident.escalated', current, gs.getUserID(), gs.getUserName());
+    }
+})(current, previous);]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-27 22:51:12&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;9c933e272f55db504deb577a6fa4e31c&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;ShopOps - Evento de P1&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_9c933e272f55db504deb577a6fa4e31c&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-27 22:51:12&lt;/sys_updated_on&gt;&lt;template/&gt;&lt;when&gt;after&lt;/when&gt;&lt;/sys_script&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=9c933e272f55db504deb577a6fa4e31c"/&gt;&lt;sys_es_latest_script action="INSERT_OR_UPDATE"&gt;&lt;id&gt;9c933e272f55db504deb577a6fa4e31c&lt;/id&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-27 22:51:11&lt;/sys_created_on&gt;&lt;sys_id&gt;ccf4f2272f55db504deb577a6fa4e3e7&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-27 22:51:11&lt;/sys_updated_on&gt;&lt;table&gt;sys_script&lt;/table&gt;&lt;use_es_latest&gt;true&lt;/use_es_latest&gt;&lt;/sys_es_latest_script&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-512313472</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>2e7547672fd5db504deb577a6fa4e356</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2b9b3680d0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>ShopOps - Evento de P1</target_name>
+<type>Business Rule</type>
+<update_domain>global</update_domain>
+<update_guid>08f472e76a55db50d647843b9da70cda</update_guid>
+<update_guid_history>08f472e76a55db50d647843b9da70cda:-512313472</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sysrule_assignment_92f1598a2f5113504deb577a6fa4e38e</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sysrule_assignment"><sysrule_assignment action="INSERT_OR_UPDATE"><active>true</active><condition table="incident">category=loja_virtual^EQ<item display_value="Loja Virtual" endquery="false" field="category" goto="false" newquery="false" operator="=" or="false" value="loja_virtual"/><item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/></condition><description/><group display_value="TI - Aplicações " name="TI - Aplicações ">a3fe4d292f09d3904deb577a6fa4e358</group><match_conditions>ALL</match_conditions><name>TI-2.1 Loja Virtual</name><order>100</order><script>/**&#13;
+* Example:&#13;
+* The following script requires personalizing the instance to add the Malware category and the Security assignment group.&#13;
+* if (current.category == "Hardware")&#13;
+*    current.assignment_group.setDisplayValue("Hardware"); &#13;
+* else if (current.category == "Software")&#13;
+*    current.assignment_group.setDisplayValue("Software");&#13;
+* else if (current.category == "Malware")&#13;
+*    current.assignment_group.setDisplayValue("Security");	&#13;
+*&#13;
+* Another Example:&#13;
+* Release Planning Example, which assigns the last person assigned to a release to the current release.&#13;
+* current.release.product.service.assigned_to;&#13;
+*/</script><sys_class_name>sysrule_assignment</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-22 23:48:23</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>92f1598a2f5113504deb577a6fa4e38e</sys_id><sys_mod_count>0</sys_mod_count><sys_name>TI-2.1 Loja Virtual</sys_name><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sysrule_assignment_92f1598a2f5113504deb577a6fa4e38e</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-22 23:48:23</sys_updated_on><table>incident</table><user/></sysrule_assignment></record_update>]]></payload>
+<payload_hash>1508753396</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>627547672fd5db504deb577a6fa4e352</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2a027f9550000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>TI-2.1 Loja Virtual</target_name>
+<type>Assignment Rule</type>
+<update_domain>global</update_domain>
+<update_guid>15125d8a4a5113503624a1291b0d4a10</update_guid>
+<update_guid_history>15125d8a4a5113503624a1291b0d4a10:1508753396</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_client_4217c5b82fd1d7104deb577a6fa4e350</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;cmdb_ci&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;ShopOps - Verificar CI crítico&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    if (isLoading) {
+        return;
+    }
+
+    g_form.hideFieldMsg('cmdb_ci', true);
+
+    if (!newValue) {
+        g_form.setValue('u_critical_service', false);
+        return;
+    }
+
+    var ga = new GlideAjax('ShopOpsCriticalCI');
+    ga.addParam('sysparm_name', 'isCritical');
+    ga.addParam('sysparm_ci_id', newValue);
+    ga.getXMLAnswer(function(answer) {
+        var isCritical = (answer === 'true');
+
+        g_form.setValue('u_critical_service', isCritical);
+
+        if (isCritical) {
+            g_form.showFieldMsg(
+                'cmdb_ci',
+                'CI crítico identificado pelo ShopOps: justificativa será obrigatória.',
+                'warning'
+            );
+        }
+    });
+}
+]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-19 02:00:12&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;4217c5b82fd1d7104deb577a6fa4e350&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;ShopOps - Verificar CI crítico&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_4217c5b82fd1d7104deb577a6fa4e350&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-19 02:00:12&lt;/sys_updated_on&gt;&lt;table&gt;incident&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;10&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1130501589</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>627547672fd5db504deb577a6fa4e357</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28c0735100000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>ShopOps - Verificar CI crítico</target_name>
+<type>Client Script</type>
+<update_domain>global</update_domain>
+<update_guid>41e9c574afd1d710e31e02ae4041c727</update_guid>
+<update_guid_history>41e9c574afd1d710e31e02ae4041c727:1130501589</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_choice_incident_category</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_choice action="INSERT_OR_UPDATE" field="category" table="incident" version="3"><sys_choice_set action="INSERT_OR_UPDATE"><element>category</element><name>incident</name><sys_class_name>sys_choice_set</sys_class_name><sys_created_by>system</sys_created_by><sys_created_on>2026-04-30 07:38:15</sys_created_on><sys_id>f4dcd2f5086403100a22e9371c04a443</sys_id><sys_mod_count>0</sys_mod_count><sys_name>category</sys_name><sys_package display_value="Incident" source="com.snc.incident">38dc92f5086403100a22e9371c04a482</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_choice_incident_category</sys_update_name><sys_updated_by>system</sys_updated_by><sys_updated_on>2026-04-30 07:38:15</sys_updated_on></sys_choice_set><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>category</element><hint/><inactive>true</inactive><label>Inquiry / Help</label><language>en</language><name>incident</name><sequence>1</sequence><synonyms/><sys_created_by>system</sys_created_by><sys_created_on>2026-04-30 07:38:15</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>3cdcd2f5086403100a22e9371c04a442</sys_id><sys_mod_count>3</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 12:23:35</sys_updated_on><value>inquiry</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>category</element><hint/><inactive>true</inactive><label>Software</label><language>en</language><name>incident</name><sequence>2</sequence><synonyms/><sys_created_by>system</sys_created_by><sys_created_on>2026-04-30 07:38:15</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>7cdcd2f5086403100a22e9371c04a442</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 11:38:16</sys_updated_on><value>software</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>category</element><hint/><inactive>true</inactive><label>Hardware</label><language>en</language><name>incident</name><sequence>3</sequence><synonyms/><sys_created_by>system</sys_created_by><sys_created_on>2026-04-30 07:38:15</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>bcdcd2f5086403100a22e9371c04a442</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 11:37:56</sys_updated_on><value>hardware</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>category</element><hint/><inactive>true</inactive><label>Network</label><language>en</language><name>incident</name><sequence>4</sequence><synonyms/><sys_created_by>system</sys_created_by><sys_created_on>2026-04-30 07:38:15</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>fcdcd2f5086403100a22e9371c04a442</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 11:37:42</sys_updated_on><value>network</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>category</element><hint/><inactive>true</inactive><label>Database</label><language>en</language><name>incident</name><sequence>5</sequence><synonyms/><sys_created_by>system</sys_created_by><sys_created_on>2026-04-30 07:38:15</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>30dcd2f5086403100a22e9371c04a443</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 11:38:03</sys_updated_on><value>database</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>category</element><hint/><inactive>false</inactive><label>Loja Virtual</label><language>en</language><name>incident</name><sequence>100</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 11:02:24</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>65f8319a2fc153104deb577a6fa4e328</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 11:02:24</sys_updated_on><value>loja_virtual</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>category</element><hint/><inactive>true</inactive><label>Password Reset</label><language>en</language><name>incident</name><sequence>100</sequence><synonyms/><sys_created_by>system</sys_created_by><sys_created_on>2026-04-30 08:25:02</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>d6872e3d08ec03100a22e9371c04a4bf</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 11:37:25</sys_updated_on><value>password_reset</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>category</element><hint/><inactive>false</inactive><label>Pagamentos</label><language>en</language><name>incident</name><sequence>200</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 11:31:48</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>f7df75962f0553104deb577a6fa4e303</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 11:31:48</sys_updated_on><value>pagamentos</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>category</element><hint/><inactive>false</inactive><label>Logística</label><language>en</language><name>incident</name><sequence>300</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 11:55:06</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>1e3502d62f0553104deb577a6fa4e306</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 11:55:06</sys_updated_on><value>logistica</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>category</element><hint/><inactive>false</inactive><label>Atendimento ao Cliente</label><language>en</language><name>incident</name><sequence>400</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 11:57:47</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>a0d5ca122f4553104deb577a6fa4e3f3</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 11:57:47</sys_updated_on><value>atendimento</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>category</element><hint/><inactive>false</inactive><label>Comunicação</label><language>en</language><name>incident</name><sequence>500</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 11:59:18</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>8d36c6522f4553104deb577a6fa4e384</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 11:59:18</sys_updated_on><value>comunicacao</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>category</element><hint/><inactive>false</inactive><label>Outros</label><language>en</language><name>incident</name><sequence>600</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 12:00:40</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>878642922f4553104deb577a6fa4e392</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 12:00:40</sys_updated_on><value>outros</value></sys_choice></sys_choice></record_update>]]></payload>
+<payload_hash>1012840931</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>667547672fd5db504deb577a6fa4e353</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2650f0fe20000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>Incident.Category</target_name>
+<type>Choice list</type>
+<update_domain>global</update_domain>
+<update_guid>aedb86daad455310608f33d7b2d84410</update_guid>
+<update_guid_history>aedb86daad455310608f33d7b2d84410:1012840931,f8db06da1c455310d68f7b08c0a617bb:2012373218,3a960692784553102c6753ebed96a91f:1012840931,7a468a52564553108034606d2395a505:170795450,20f502520e45531000730f0714298d75:389298816,d5558edeff0553104560786874645999:800316543,3671065a4d055310e5d2314f84bb445e:-537691823,f361c25a5b055310553450eb21cca20f:519634304,fd61825a46055310721e3d32dc14ef04:434140005,ee51025af30553109f1e139704dd9b81:-1044389306,a851ce1a28055310f9629a2186323e91:-1123689511,5e418e1a17055310bf738ddad9363e10:-725642374,c0004a966f0553105c74104dbeb63a4e:-1642782309,3949399af4c15310ba84f4809d1b7dcf:1914178782,7d49399a73c153109a71b467574354ab:-1111534917</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_policy_07d7b6c82fd993104deb577a6fa4e349</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_ui_policy"&gt;&lt;sys_ui_policy action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;conditions table="incident"&gt;u_critical_service=true^EQ&lt;item endquery="false" field="u_critical_service" goto="false" newquery="false" operator="=" or="false" value="true"/&gt;&lt;item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/&gt;&lt;/conditions&gt;&lt;description/&gt;&lt;global&gt;true&lt;/global&gt;&lt;inherit&gt;false&lt;/inherit&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;model_id/&gt;&lt;model_table/&gt;&lt;on_load&gt;true&lt;/on_load&gt;&lt;order&gt;100&lt;/order&gt;&lt;reverse_if_false&gt;true&lt;/reverse_if_false&gt;&lt;run_scripts&gt;false&lt;/run_scripts&gt;&lt;script_false&gt;&lt;![CDATA[function onCondition() {
+
+}]]&gt;&lt;/script_false&gt;&lt;script_true&gt;&lt;![CDATA[function onCondition() {
+
+}]]&gt;&lt;/script_true&gt;&lt;set_values/&gt;&lt;short_description&gt;Justificativa obrigatória quando serviço crítico&lt;/short_description&gt;&lt;sys_class_name&gt;sys_ui_policy&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-17 02:14:12&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;07d7b6c82fd993104deb577a6fa4e349&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Justificativa obrigatória quando serviço crítico&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ui_policy_07d7b6c82fd993104deb577a6fa4e349&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-17 02:14:12&lt;/sys_updated_on&gt;&lt;table&gt;incident&lt;/table&gt;&lt;ui_type&gt;0&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_ui_policy&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1401928857</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>667547672fd5db504deb577a6fa4e358</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a281c74dd30000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>Justificativa obrigatória quando serviço crítico</target_name>
+<type>UI Policy</type>
+<update_domain>global</update_domain>
+<update_guid>aae93ac840d99310f585802530fe8e09</update_guid>
+<update_guid_history>aae93ac840d99310f585802530fe8e09:-1401928857</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_incident_u_critical_justification</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update&gt;&lt;sys_dictionary action="INSERT_OR_UPDATE" element="u_critical_justification" table="incident"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;attributes/&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label&gt;Justificativa de criticidade &lt;/column_label&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent/&gt;&lt;dependent_on_field/&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;u_critical_justification&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;internal_type display_value="String"&gt;string&lt;/internal_type&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max_length&gt;500&lt;/max_length&gt;&lt;name&gt;incident&lt;/name&gt;&lt;next_element/&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_only_option/&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_dictionary&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-17 00:32:12&lt;/sys_created_on&gt;&lt;sys_id&gt;3c32ae042f5993104deb577a6fa4e3a0&lt;/sys_id&gt;&lt;sys_name&gt;Justificativa de criticidade &lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_dictionary_incident_u_critical_justification&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-17 00:32:12&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;false&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_dictionary&gt;&lt;/record_update&gt;</payload>
+<payload_hash>386992243</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>6a7547672fd5db504deb577a6fa4e354</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28169f0650000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>Incident.Justificativa de criticidade </target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>6c922a443b599310ba845eb4932e5bf7</update_guid>
+<update_guid_history>6c922a443b599310ba845eb4932e5bf7:386992243</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="ShopOps">6dbd26b62f1197504deb577a6fa4e334</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_section_5f5fae7a2f1197504deb577a6fa4e329</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="" section_id="5f5fae7a2f1197504deb577a6fa4e329" sys_domain="global" table="x_2073319_shopops_pedido" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>number</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-25 14:31:24</sys_created_on><sys_id>a35fae7a2f1197504deb577a6fa4e335</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="x_2073319_shopops_pedido" sys_domain="global" view="Default view">5f5fae7a2f1197504deb577a6fa4e329</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-25 14:31:24</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption/><header>false</header><name>x_2073319_shopops_pedido</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-25 14:31:24</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>5f5fae7a2f1197504deb577a6fa4e329</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2073319_shopops_pedido</sys_name><sys_overrides/><sys_package display_value="ShopOps" source="x_2073319_shopops">6dbd26b62f1197504deb577a6fa4e334</sys_package><sys_policy/><sys_scope display_value="ShopOps">6dbd26b62f1197504deb577a6fa4e334</sys_scope><sys_update_name>sys_ui_section_5f5fae7a2f1197504deb577a6fa4e329</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-25 14:31:24</sys_updated_on><sys_user/><title>true</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+<payload_hash>-2043620858</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>6a7547672fd5db504deb577a6fa4e359</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2ad9d1d020000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>x_2073319_shopops_pedido</table>
+<target_name>Pedido </target_name>
+<type>Form Layout</type>
+<update_domain>global</update_domain>
+<update_guid>ef5fae7abc1197501e987bfe11fa9337</update_guid>
+<update_guid_history>ef5fae7abc1197501e987bfe11fa9337:-2043620858,135fae7a87119750d086c7d9ce522d30:-544754976</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sysevent_register_b44a1c352fdd5f104deb577a6fa4e355</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sysevent_register"><sysevent_register action="INSERT_OR_UPDATE"><caller_access/><derived_priority>100</derived_priority><description>Disparado quando um incidente crítico é criado </description><event_name>shopops.incident.escalated</event_name><fired_by>UI Action: Escalar como crítico</fired_by><priority>100</priority><queue/><suffix/><sys_class_name>sysevent_register</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-22 01:08:10</sys_created_on><sys_id>b44a1c352fdd5f104deb577a6fa4e355</sys_id><sys_mod_count>0</sys_mod_count><sys_name>shopops.incident.escalated</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sysevent_register_b44a1c352fdd5f104deb577a6fa4e355</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-22 01:08:10</sys_updated_on><table>incident</table></sysevent_register></record_update>]]></payload>
+<payload_hash>198898894</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>6e7547672fd5db504deb577a6fa4e350</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a29b4aa8160000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>shopops.incident.escalated</target_name>
+<type>Event Registration</type>
+<update_domain>global</update_domain>
+<update_guid>48ca94bdfd9d5f10441b43c0e4cce66b</update_guid>
+<update_guid_history>48ca94bdfd9d5f10441b43c0e4cce66b:198898894</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_incident_u_critical_service_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="u_critical_service" label="Serviço crítico" language="en" table="incident"><sys_documentation action="INSERT_OR_UPDATE"><element>u_critical_service</element><help/><hint/><label>Serviço crítico</label><language>en</language><name>incident</name><plural>Serviço críticos</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-17 00:29:38</sys_created_on><sys_id>baf1a6042f5993104deb577a6fa4e3ae</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Serviço crítico</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_documentation_incident_u_critical_service_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-17 00:29:38</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>1952875503</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>6e7547672fd5db504deb577a6fa4e355</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2816795ef0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>Incident.Serviço crítico</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>4bf1a6041c5993106348cafa32fef8c8</update_guid>
+<update_guid_history>4bf1a6041c5993106348cafa32fef8c8:1952875503</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sysrule_assignment_28ab9d5b2f811b104deb577a6fa4e389</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sysrule_assignment"><sysrule_assignment action="INSERT_OR_UPDATE"><active>true</active><condition table="incident">categoryINloja_virtual,pagamentos,logistica,atendimento^EQ<item display_value="loja_virtual,pagamentos,logistica,atendimento" endquery="false" field="category" goto="false" newquery="false" operator="IN" or="false" value="loja_virtual,pagamentos,logistica,atendimento"/><item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/></condition><description/><group display_value="TI - Aplicações " name="TI - Aplicações ">a3fe4d292f09d3904deb577a6fa4e358</group><match_conditions>ALL</match_conditions><name>TI-2.1 Atribuir para TI - Aplicações</name><order>100</order><script>/**&#13;
+* Example:&#13;
+* The following script requires personalizing the instance to add the Malware category and the Security assignment group.&#13;
+* if (current.category == "Hardware")&#13;
+*    current.assignment_group.setDisplayValue("Hardware"); &#13;
+* else if (current.category == "Software")&#13;
+*    current.assignment_group.setDisplayValue("Software");&#13;
+* else if (current.category == "Malware")&#13;
+*    current.assignment_group.setDisplayValue("Security");	&#13;
+*&#13;
+* Another Example:&#13;
+* Release Planning Example, which assigns the last person assigned to a release to the current release.&#13;
+* current.release.product.service.assigned_to;&#13;
+*/</script><sys_class_name>sysrule_assignment</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-14 11:33:43</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>28ab9d5b2f811b104deb577a6fa4e389</sys_id><sys_mod_count>1</sys_mod_count><sys_name>TI-2.1 Atribuir para TI - Aplicações</sys_name><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sysrule_assignment_28ab9d5b2f811b104deb577a6fa4e389</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-14 11:38:12</sys_updated_on><table>incident</table><user/></sysrule_assignment></record_update>]]></payload>
+<payload_hash>632327793</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>a27547672fd5db504deb577a6fa4e351</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a27458978c0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>TI-2.1 Atribuir para TI - Aplicações</target_name>
+<type>Assignment Rule</type>
+<update_domain>global</update_domain>
+<update_guid>833ed19f30811b10f265e8ad03686c56</update_guid>
+<update_guid_history>833ed19f30811b10f265e8ad03686c56:632327793,693d991f8c811b1032cf86424dd78b43:-124532493</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_properties_cd8bb0c72f8197104deb577a6fa4e3de</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties"><sys_properties action="INSERT_OR_UPDATE"><choices/><description/><ignore_cache>true</ignore_cache><is_private>false</is_private><name>shopops.critical_cis</name><read_roles/><suffix/><sys_class_name>sys_properties</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-13 14:36:11</sys_created_on><sys_id>cd8bb0c72f8197104deb577a6fa4e3de</sys_id><sys_mod_count>2</sys_mod_count><sys_name>shopops.critical_cis</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_properties_cd8bb0c72f8197104deb577a6fa4e3de</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-15 00:09:12</sys_updated_on><type>string</type><value>Gateway de Pagamento (mock), ShopOps - Loja Virtual </value><write_roles/></sys_properties><sys_translated_text action="delete_multiple" query="documentkey=cd8bb0c72f8197104deb577a6fa4e3de"/></record_update>]]></payload>
+<payload_hash>-45309753</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>a27547672fd5db504deb577a6fa4e356</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2770827610000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table/>
+<target_name>shopops.critical_cis</target_name>
+<type>System Property</type>
+<update_domain>global</update_domain>
+<update_guid>8c2a84231d855b1006ce373d29c0964c</update_guid>
+<update_guid_history>8c2a84231d855b1006ce373d29c0964c:-45309753,e7d6fd5be3451b1020bf44d088ff1e7b:-464967609,a06d34cb3bcd57105433648f3f1de812:-45309753</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sysrule_assignment_d47295ca2f5113504deb577a6fa4e3e0</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sysrule_assignment"><sysrule_assignment action="INSERT_OR_UPDATE"><active>true</active><condition table="incident">category=comunicacao^EQ<item display_value="Comunicação" endquery="false" field="category" goto="false" newquery="false" operator="=" or="false" value="comunicacao"/><item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/></condition><description/><group display_value="TI - Infraestrutura " name="TI - Infraestrutura ">4d2f81692f09d3904deb577a6fa4e329</group><match_conditions>ALL</match_conditions><name>TI-2.1 E-mail</name><order>100</order><script>/**&#13;
+* Example:&#13;
+* The following script requires personalizing the instance to add the Malware category and the Security assignment group.&#13;
+* if (current.category == "Hardware")&#13;
+*    current.assignment_group.setDisplayValue("Hardware"); &#13;
+* else if (current.category == "Software")&#13;
+*    current.assignment_group.setDisplayValue("Software");&#13;
+* else if (current.category == "Malware")&#13;
+*    current.assignment_group.setDisplayValue("Security");	&#13;
+*&#13;
+* Another Example:&#13;
+* Release Planning Example, which assigns the last person assigned to a release to the current release.&#13;
+* current.release.product.service.assigned_to;&#13;
+*/</script><sys_class_name>sysrule_assignment</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-22 23:50:25</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>d47295ca2f5113504deb577a6fa4e3e0</sys_id><sys_mod_count>0</sys_mod_count><sys_name>TI-2.1 E-mail</sys_name><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sysrule_assignment_d47295ca2f5113504deb577a6fa4e3e0</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-22 23:50:25</sys_updated_on><table>incident</table><user/></sysrule_assignment></record_update>]]></payload>
+<payload_hash>-1014903583</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>a67547672fd5db504deb577a6fa4e352</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2a029d4a10000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>TI-2.1 E-mail</target_name>
+<type>Assignment Rule</type>
+<update_domain>global</update_domain>
+<update_guid>7a8299ca9551135053564b5316907f56</update_guid>
+<update_guid_history>7a8299ca9551135053564b5316907f56:-1014903583</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_client_7092f6fe2f1197504deb577a6fa4e348</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;impact&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;ShopOps - Aviso de impacto alto&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+   if (isLoading || newValue === '') {
+      return;
+   }
+
+   g_form.hideFieldMsg('impact', true);
+
+   if (newValue === '1') {
+      g_form.showFieldMsg('impact', 'Impacto alto: avise o Gestor de Operações e o SAC.', 'info');
+   }
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-25 14:50:05&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;7092f6fe2f1197504deb577a6fa4e348&lt;/sys_id&gt;&lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;&lt;sys_name&gt;ShopOps - Aviso de impacto alto&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_7092f6fe2f1197504deb577a6fa4e348&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-27 22:00:46&lt;/sys_updated_on&gt;&lt;table&gt;incident&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;0&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1893591002</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>a67547672fd5db504deb577a6fa4e357</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2b9853d2b0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>ShopOps - Aviso de impacto alto</target_name>
+<type>Client Script</type>
+<update_domain>global</update_domain>
+<update_guid>69696aa38c15db5001b1622efb4a13cd</update_guid>
+<update_guid_history>69696aa38c15db5001b1622efb4a13cd:1893591002,223a056f71599b502174b93c2692bdb4:-1456391723,85a332ba821197509c266cc158111bd2:994521301</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_choice_incident_subcategory</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_choice action="INSERT_OR_UPDATE" field="subcategory" table="incident" version="3"><sys_choice_set action="INSERT_OR_UPDATE"><element>subcategory</element><name>incident</name><sys_class_name>sys_choice_set</sys_class_name><sys_created_by>system</sys_created_by><sys_created_on>2026-04-30 07:38:15</sys_created_on><sys_id>7cdcd2f5086403100a22e9371c04a447</sys_id><sys_mod_count>0</sys_mod_count><sys_name>subcategory</sys_name><sys_package display_value="Incident" source="com.snc.incident">38dc92f5086403100a22e9371c04a482</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_choice_incident_subcategory</sys_update_name><sys_updated_by>system</sys_updated_by><sys_updated_on>2026-04-30 07:38:15</sys_updated_on></sys_choice_set><sys_choice action="INSERT_OR_UPDATE"><dependent_value>inquiry</dependent_value><element>subcategory</element><hint/><inactive>true</inactive><label>Antivirus</label><language>en</language><name>incident</name><sequence/><synonyms/><sys_created_by>system</sys_created_by><sys_created_on>2026-04-30 07:38:15</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>34dcd2f5086403100a22e9371c04a446</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 00:07:57</sys_updated_on><value>antivirus</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>hardware</dependent_value><element>subcategory</element><hint/><inactive>true</inactive><label>CPU</label><language>en</language><name>incident</name><sequence/><synonyms/><sys_created_by>system</sys_created_by><sys_created_on>2026-04-30 07:38:15</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>78dcd2f5086403100a22e9371c04a446</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 00:07:35</sys_updated_on><value>cpu</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>database</dependent_value><element>subcategory</element><hint/><inactive>true</inactive><label>DB2</label><language>en</language><name>incident</name><sequence/><synonyms/><sys_created_by>system</sys_created_by><sys_created_on>2026-04-30 07:38:15</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>34dcd2f5086403100a22e9371c04a447</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 00:07:59</sys_updated_on><value>db2</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>network</dependent_value><element>subcategory</element><hint/><inactive>true</inactive><label>DHCP</label><language>en</language><name>incident</name><sequence/><synonyms/><sys_created_by>system</sys_created_by><sys_created_on>2026-04-30 07:38:15</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>70dcd2f5086403100a22e9371c04a447</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 00:08:07</sys_updated_on><value>dhcp</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>hardware</dependent_value><element>subcategory</element><hint/><inactive>true</inactive><label>Disk</label><language>en</language><name>incident</name><sequence/><synonyms/><sys_created_by>system</sys_created_by><sys_created_on>2026-04-30 07:38:15</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>f8dcd2f5086403100a22e9371c04a446</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 00:07:47</sys_updated_on><value>disk</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>network</dependent_value><element>subcategory</element><hint/><inactive>true</inactive><label>DNS</label><language>en</language><name>incident</name><sequence/><synonyms/><sys_created_by>system</sys_created_by><sys_created_on>2026-04-30 07:38:15</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>f0dcd2f5086403100a22e9371c04a447</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 00:08:27</sys_updated_on><value>dns</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>software</dependent_value><element>subcategory</element><hint/><inactive>true</inactive><label>Email</label><language>en</language><name>incident</name><sequence/><synonyms/><sys_created_by>system</sys_created_by><sys_created_on>2026-04-30 07:38:15</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>38dcd2f5086403100a22e9371c04a446</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 00:08:03</sys_updated_on><value>email</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>inquiry</dependent_value><element>subcategory</element><hint/><inactive>true</inactive><label>Email</label><language>en</language><name>incident</name><sequence/><synonyms/><sys_created_by>system</sys_created_by><sys_created_on>2026-04-30 07:38:15</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>74dcd2f5086403100a22e9371c04a446</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 00:08:10</sys_updated_on><value>email</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>inquiry</dependent_value><element>subcategory</element><hint/><inactive>true</inactive><label>Internal Application</label><language>en</language><name>incident</name><sequence/><synonyms/><sys_created_by>system</sys_created_by><sys_created_on>2026-04-30 07:38:15</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>b4dcd2f5086403100a22e9371c04a446</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 00:08:19</sys_updated_on><value>internal application</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>network</dependent_value><element>subcategory</element><hint/><inactive>true</inactive><label>IP Address</label><language>en</language><name>incident</name><sequence/><synonyms/><sys_created_by>system</sys_created_by><sys_created_on>2026-04-30 07:38:15</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>b0dcd2f5086403100a22e9371c04a447</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 00:08:17</sys_updated_on><value>ip address</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>hardware</dependent_value><element>subcategory</element><hint/><inactive>true</inactive><label>Keyboard</label><language>en</language><name>incident</name><sequence/><synonyms/><sys_created_by>system</sys_created_by><sys_created_on>2026-04-30 07:38:15</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>7cdcd2f5086403100a22e9371c04a446</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 00:08:15</sys_updated_on><value>keyboard</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>hardware</dependent_value><element>subcategory</element><hint/><inactive>true</inactive><label>Memory</label><language>en</language><name>incident</name><sequence/><synonyms/><sys_created_by>system</sys_created_by><sys_created_on>2026-04-30 07:38:15</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>b8dcd2f5086403100a22e9371c04a446</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 00:08:23</sys_updated_on><value>memory</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>hardware</dependent_value><element>subcategory</element><hint/><inactive>true</inactive><label>Monitor</label><language>en</language><name>incident</name><sequence/><synonyms/><sys_created_by>system</sys_created_by><sys_created_on>2026-04-30 07:38:15</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>3cdcd2f5086403100a22e9371c04a446</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 00:08:05</sys_updated_on><value>monitor</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>hardware</dependent_value><element>subcategory</element><hint/><inactive>true</inactive><label>Mouse</label><language>en</language><name>incident</name><sequence/><synonyms/><sys_created_by>system</sys_created_by><sys_created_on>2026-04-30 07:38:15</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>bcdcd2f5086403100a22e9371c04a446</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 00:08:25</sys_updated_on><value>mouse</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>database</dependent_value><element>subcategory</element><hint/><inactive>true</inactive><label>Oracle</label><language>en</language><name>incident</name><sequence/><synonyms/><sys_created_by>system</sys_created_by><sys_created_on>2026-04-30 07:38:15</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>74dcd2f5086403100a22e9371c04a447</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 00:08:12</sys_updated_on><value>oracle</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>software</dependent_value><element>subcategory</element><hint/><inactive>true</inactive><label>Operating System</label><language>en</language><name>incident</name><sequence/><synonyms/><sys_created_by>system</sys_created_by><sys_created_on>2026-04-30 07:38:15</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>f4dcd2f5086403100a22e9371c04a446</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 00:08:29</sys_updated_on><value>os</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>database</dependent_value><element>subcategory</element><hint/><inactive>true</inactive><label>MS SQL Server</label><language>en</language><name>incident</name><sequence/><synonyms/><sys_created_by>system</sys_created_by><sys_created_on>2026-04-30 07:38:15</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>b4dcd2f5086403100a22e9371c04a447</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 00:08:21</sys_updated_on><value>sql server</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>network</dependent_value><element>subcategory</element><hint/><inactive>true</inactive><label>VPN</label><language>en</language><name>incident</name><sequence/><synonyms/><sys_created_by>system</sys_created_by><sys_created_on>2026-04-30 07:38:15</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>fcdcd2f5086403100a22e9371c04a446</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 00:07:44</sys_updated_on><value>vpn</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>network</dependent_value><element>subcategory</element><hint/><inactive>true</inactive><label>Wireless</label><language>en</language><name>incident</name><sequence/><synonyms/><sys_created_by>system</sys_created_by><sys_created_on>2026-04-30 07:38:15</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>30dcd2f5086403100a22e9371c04a447</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 00:07:55</sys_updated_on><value>wireless</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>outros</dependent_value><element>subcategory</element><hint/><inactive>false</inactive><label>Acesso/Permissão</label><language>en</language><name>incident</name><sequence>100</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 12:01:06</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>2f9606922f4553104deb577a6fa4e381</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 12:01:06</sys_updated_on><value>acesso_permissao</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>comunicacao</dependent_value><element>subcategory</element><hint/><inactive>false</inactive><label>E-mail transacional não enviado</label><language>en</language><name>incident</name><sequence>100</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 11:59:50</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>e3468a522f4553104deb577a6fa4e31d</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 11:59:50</sys_updated_on><value>email_nao_enviado</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>pagamentos</dependent_value><element>subcategory</element><hint/><inactive>false</inactive><label>Falha de autorização</label><language>en</language><name>incident</name><sequence>100</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 11:32:38</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>78004a962f0553104deb577a6fa4e3e5</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 11:32:38</sys_updated_on><value>falha_autorizacao</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>loja_virtual</dependent_value><element>subcategory</element><hint/><inactive>false</inactive><label>Indisponibilidade</label><language>en</language><name>incident</name><sequence>100</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 11:14:52</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>c0d939da2fc153104deb577a6fa4e38d</sys_id><sys_mod_count>1</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-13 00:13:51</sys_updated_on><value>indisponibilidade</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>logistica</dependent_value><element>subcategory</element><hint/><inactive>false</inactive><label>Rastreio incorreto</label><language>en</language><name>incident</name><sequence>100</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 11:55:51</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>ca558ede2f0553104deb577a6fa4e3a6</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 11:55:51</sys_updated_on><value>rastreio_incorreto</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>atendimento</dependent_value><element>subcategory </element><hint/><inactive>false</inactive><label>Painel do SAC indisponível</label><language>en</language><name>incident</name><sequence>100</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 11:58:22</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>b5f502522f4553104deb577a6fa4e382</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 11:58:22</sys_updated_on><value>sac_indisponivel</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>comunicacao</dependent_value><element>subcategory</element><hint/><inactive>false</inactive><label>Atraso de E-mail</label><language>en</language><name>incident</name><sequence>200</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 12:00:21</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>5f660a122f4553104deb577a6fa4e3e1</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 12:00:21</sys_updated_on><value>atraso_email</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>outros</dependent_value><element>subcategory</element><hint/><inactive>false</inactive><label>Dúvida</label><language>en</language><name>incident</name><sequence>200</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 12:02:30</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>d9f60e922f4553104deb577a6fa4e3ee</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 12:02:30</sys_updated_on><value>duvida</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>logistica</dependent_value><element>subcategory</element><hint/><inactive>false</inactive><label>Falha de integração com ERP</label><language>en</language><name>incident</name><sequence>200</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 11:56:31</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>9585c2122f4553104deb577a6fa4e3cb</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 11:56:31</sys_updated_on><value>falha_integracao_erp</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>atendimento</dependent_value><element>subcategory</element><hint/><inactive>false</inactive><label>Fila/Tickets</label><language>en</language><name>incident</name><sequence>200</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 11:58:51</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>021606522f4553104deb577a6fa4e39e</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 11:58:51</sys_updated_on><value>fila_tickets</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>pagamentos</dependent_value><element>subcategory</element><hint/><inactive>false</inactive><label>Gateway Indisponível</label><language>en</language><name>incident</name><sequence>200</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 11:33:17</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>2530ce962f0553104deb577a6fa4e35e</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 11:33:17</sys_updated_on><value>gateway_indisponivel</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>loja_virtual</dependent_value><element>subcategory</element><hint/><inactive>false</inactive><label>Lentidão</label><language>en</language><name>incident</name><sequence>200</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 11:15:32</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>512c39de2fc153104deb577a6fa4e386</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 11:15:32</sys_updated_on><value>lentidao</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>loja_virtual</dependent_value><element>subcategory</element><hint/><inactive>false</inactive><label>Erro no checkout</label><language>en</language><name>incident</name><sequence>300</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 12:03:40</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>ad178e1a2f0553104deb577a6fa4e398</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 12:03:40</sys_updated_on><value>erro_checkout</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>logistica</dependent_value><element>subcategory </element><hint/><inactive>false</inactive><label>Estoque divergente</label><language>en</language><name>incident</name><sequence>300</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 11:57:06</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>32a58ede2f0553104deb577a6fa4e3f0</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 11:57:06</sys_updated_on><value>estoque_divergente</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>pagamentos </dependent_value><element>subcategory</element><hint/><inactive>false</inactive><label>Estorno/Conciliação</label><language>en</language><name>incident</name><sequence>300</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 11:33:57</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>3250c2d62f0553104deb577a6fa4e385</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 11:33:57</sys_updated_on><value>estorno_conciliacao</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value>loja_virtual</dependent_value><element>subcategory</element><hint/><inactive>false</inactive><label>Catálogo/Preços</label><language>en</language><name>incident</name><sequence>400</sequence><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-11 12:04:16</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>4d570ad22f4553104deb577a6fa4e37a</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-11 12:04:16</sys_updated_on><value>catalogo_precos</value></sys_choice></sys_choice></record_update>]]></payload>
+<payload_hash>-558806847</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>aa7547672fd5db504deb577a6fa4e353</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a26cbfb0b70000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>Incident.Subcategory</target_name>
+<type>Choice list</type>
+<update_domain>global</update_domain>
+<update_guid>3c08393e3f0d17102fd8078e612c4672</update_guid>
+<update_guid_history>3c08393e3f0d17102fd8078e612c4672:-558806847,02c635ba210d171061aa6131a6f973ed:780998146,65c635baed0d1710fbed6dee2a026fc6:-683861759,45c635bac50d17100ba6acd46900127a:36256642,24c6f1ba230d1710d04c328ae01fc8ec:1023606085,84c6f1ba110d1710ef76ba6db9578287:483500954,37b6f1ba650d1710bffd663512df3c54:1994869143,4fb6b1ba440d171068ec7c1822f957fb:980080242,6eb6b1ba5e0d1710cdd1678ff1221aaf:-1587174143,c6b6b1ba040d17107d1c890bfcb78b6d:2107579518,65b6b1baae0d1710215eca51ae78f93a:-694270173,68b671baaf0d1710807670c60c46f5bc:61646842,8cb671ba600d1710e0e0930df393c995:-1405522353,23a671baea0d1710c7ff7e88256a9431:1882288452,faa631baae0d171043308c0556f2a6bf:1430523553,16a631ba8e0d1710fde2f8596c20de67:-1059962914,7da631ba300d171050eb7dc413bdbd0e:-1212371205,7b96fd7a610d1710eb2b740d5190162d:-1215353384,0396bd7a360d171073174793d0172aec:-514873331,4196bd7abb0d1710cd1e83ca493c8d3c:1561315832,2767cad2ba4553108ecb3652c4b73f4c:-1357741687,f247c6d20c4553100abaf995e4ba3fef:-2014888993,8e07ce92c44553103917d3c2671305f2:-157255078,ddb686921d455310451c0833e3c02bc6:-1851508547,9e86429257455310131cb61a9dcff95f:69470060,32664e52ac45531027f1f6f558281af5:-564833079,1436c652584553107b29e220af75f56b:-1468742106,9116c252b24553102904962e3d8e8bf1:-1659972986,f6c5ca12cd4553106cd0ce551eb084d7:-1392868626,c6a5c612a445531046619aa145e155c5:-1687212957,e085c212fd4553106fd8fb5f4e437ebe:-2041913722,eb70c6d604055310b9c056afb269e793:1628265183,3150c2d6f8055310b99f5c5c2ea4c614:-1397396961,9c30ce964d055310f5aef984372c2d50:-302177653,754c3ddecec1531041b84b477c2b31eb:-1702023183,4c2c39de01c15310bdf4a78f441a5a6b:1486032563,8c2c39d27dc15310f58bfdfd0a418c0b:1089218209</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_policy_7f6937c62f1553504deb577a6fa4e372</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_ui_policy"&gt;&lt;sys_ui_policy action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;conditions table="incident"&gt;category=pagamentos^EQ&lt;item display_value="Pagamentos" endquery="false" field="category" goto="false" newquery="false" operator="=" or="false" value="pagamentos"/&gt;&lt;item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/&gt;&lt;/conditions&gt;&lt;description/&gt;&lt;global&gt;true&lt;/global&gt;&lt;inherit&gt;false&lt;/inherit&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;model_id/&gt;&lt;model_table/&gt;&lt;on_load&gt;true&lt;/on_load&gt;&lt;order&gt;100&lt;/order&gt;&lt;reverse_if_false&gt;true&lt;/reverse_if_false&gt;&lt;run_scripts&gt;false&lt;/run_scripts&gt;&lt;script_false&gt;&lt;![CDATA[function onCondition() {
+
+}]]&gt;&lt;/script_false&gt;&lt;script_true&gt;&lt;![CDATA[function onCondition() {
+
+}]]&gt;&lt;/script_true&gt;&lt;set_values/&gt;&lt;short_description&gt;ShopOps - Pedido afetado obrigatório quando for Pagamentos&lt;/short_description&gt;&lt;sys_class_name&gt;sys_ui_policy&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-23 12:19:12&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;7f6937c62f1553504deb577a6fa4e372&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;ShopOps - Pedido afetado obrigatório quando for Pagamentos&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ui_policy_7f6937c62f1553504deb577a6fa4e372&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-23 12:19:12&lt;/sys_updated_on&gt;&lt;table&gt;incident&lt;/table&gt;&lt;ui_type&gt;0&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_ui_policy&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1464109561</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>aa7547672fd5db504deb577a6fa4e358</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2a2d75d690000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>ShopOps - Pedido afetado obrigatório quando for Pagamentos</target_name>
+<type>UI Policy</type>
+<update_domain>global</update_domain>
+<update_guid>efed338e881553500a46789d9be4b4f6</update_guid>
+<update_guid_history>efed338e881553500a46789d9be4b4f6:-1464109561</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>contract_sla_7d0ecb3c2f911b104deb577a6fa4e388</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="contract_sla"><contract_sla action="INSERT_OR_UPDATE"><active>true</active><adv_condition_type>none</adv_condition_type><cancel_condition table="incident">priority!=2^EQ<item display_value="2 - High" endquery="false" field="priority" goto="false" newquery="false" operator="!=" or="false" value="2"/><item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/></cancel_condition><collection>incident</collection><condition_class/><duration>1970-01-01 08:00:00</duration><duration_type/><enable_logging>false</enable_logging><flow display_value="Default SLA flow">828f267973333300e289235f04f6a7a3</flow><name>ShopOps P2 - Resolução </name><pause_condition table="incident">state=3^EQ<item display_value="On Hold" endquery="false" field="state" goto="false" newquery="false" operator="=" or="false" value="3"/><item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/></pause_condition><relative_duration_works_on>Task record</relative_duration_works_on><reset_action>cancel</reset_action><reset_condition/><resume_condition/><retroactive>false</retroactive><retroactive_pause>true</retroactive_pause><schedule display_value="8-5 weekdays">08fcd0830a0a0b2600079f56b1adb9ae</schedule><schedule_source>sla_definition</schedule_source><schedule_source_field/><set_start_to/><start_condition table="incident">priority=2^active=true^EQ<item display_value="2 - High" endquery="false" field="priority" goto="false" newquery="false" operator="=" or="false" value="2"/><item endquery="false" field="active" goto="false" newquery="false" operator="=" or="false" value="true"/><item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/></start_condition><stop_condition table="incident">state=6^ORstate=7^EQ<item display_value="Resolved" endquery="false" field="state" goto="false" newquery="false" operator="=" or="false" value="6"/><item display_value="Closed" endquery="false" field="state" goto="false" newquery="false" operator="=" or="true" value="7"/><item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/></stop_condition><sys_class_name>contract_sla</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-19 11:41:42</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>7d0ecb3c2f911b104deb577a6fa4e388</sys_id><sys_mod_count>4</sys_mod_count><sys_name>ShopOps P2 - Resolução </sys_name><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>contract_sla_7d0ecb3c2f911b104deb577a6fa4e388</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-23 11:12:51</sys_updated_on><target>resolution</target><timezone/><timezone_source>task.caller_id.time_zone</timezone_source><type>SLA</type><vendor/><when_to_cancel>on_condition</when_to_cancel><when_to_resume>on_condition</when_to_resume><workflow/></contract_sla><sys_translated_text action="delete_multiple" query="documentkey=7d0ecb3c2f911b104deb577a6fa4e388"/></record_update>]]></payload>
+<payload_hash>-578469358</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>ae7547672fd5db504deb577a6fa4e34f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2a29a9caf0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>ShopOps P2 - Resolução </target_name>
+<type>SLA Definition</type>
+<update_domain>global</update_domain>
+<update_guid>afbe6bc255d153504ceab5177a7496c2</update_guid>
+<update_guid_history>afbe6bc255d153504ceab5177a7496c2:-578469358,3cd405c957dd1b102436d270758fc298:-236125323,bcc117f08bd11b10ab3878535a2a65d4:-1896652170,3991dfb006d11b10bfc8ad792a3e7f96:333339152,0ffe837ca6911b102f7bad4b8a0a92b6:-287384689</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_incident_u_critical_service</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update&gt;&lt;sys_dictionary action="INSERT_OR_UPDATE" element="u_critical_service" table="incident"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;attributes/&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label&gt;Serviço crítico&lt;/column_label&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value&gt;false&lt;/default_value&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent/&gt;&lt;dependent_on_field/&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;u_critical_service&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;internal_type display_value=""&gt;boolean&lt;/internal_type&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max_length&gt;40&lt;/max_length&gt;&lt;name&gt;incident&lt;/name&gt;&lt;next_element/&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_only_option&gt;strict_read_only&lt;/read_only_option&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_dictionary&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-17 00:29:37&lt;/sys_created_on&gt;&lt;sys_id&gt;64f026802f5993104deb577a6fa4e372&lt;/sys_id&gt;&lt;sys_name&gt;Serviço crítico&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_dictionary_incident_u_critical_service&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-17 02:02:40&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;false&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_dictionary&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-254675000</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>ae7547672fd5db504deb577a6fa4e354</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a281bcc1910000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>Incident.Serviço crítico</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>714736889cd99310ce796f7b33c78d3e</update_guid>
+<update_guid_history>714736889cd99310ce796f7b33c78d3e:-254675000,8ff1a6049b5993105931263e761924c4:-477276344</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_section_bf1d96e3c0a801640190725e63f8ac80</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="" section_id="bf1d96e3c0a801640190725e63f8ac80" sys_domain="global" table="incident" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>number</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-23 11:56:27</sys_created_on><sys_id>9eb8bf462f1553504deb577a6fa4e354</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-23 11:56:27</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>caller_id</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-23 11:56:27</sys_created_on><sys_id>92b8bf462f1553504deb577a6fa4e356</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-23 11:56:27</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>cmdb_ci</element><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-23 11:56:27</sys_created_on><sys_id>5eb8bf462f1553504deb577a6fa4e356</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-23 11:56:27</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>category</element><position>3</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-23 11:56:27</sys_created_on><sys_id>1ab8bf462f1553504deb577a6fa4e357</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-23 11:56:27</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>subcategory</element><position>4</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-23 11:56:27</sys_created_on><sys_id>d2b8bf462f1553504deb577a6fa4e358</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-23 11:56:27</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>u_affected_order</element><position>5</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-23 11:56:27</sys_created_on><sys_id>9eb8bf462f1553504deb577a6fa4e358</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-23 11:56:27</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>business_service</element><position>6</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-23 11:56:27</sys_created_on><sys_id>5ab8bf462f1553504deb577a6fa4e359</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-23 11:56:27</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>state</element><position>7</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-23 11:56:27</sys_created_on><sys_id>16b8bf462f1553504deb577a6fa4e35a</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-23 11:56:27</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>impact</element><position>8</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-23 11:56:27</sys_created_on><sys_id>deb8bf462f1553504deb577a6fa4e35a</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-23 11:56:27</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>urgency</element><position>9</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-23 11:56:27</sys_created_on><sys_id>9ab8bf462f1553504deb577a6fa4e35b</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-23 11:56:27</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>priority</element><position>10</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-23 11:56:27</sys_created_on><sys_id>56b8bf462f1553504deb577a6fa4e35c</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-23 11:56:27</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>assignment_group</element><position>11</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-23 11:56:27</sys_created_on><sys_id>12b8bf462f1553504deb577a6fa4e35d</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-23 11:56:27</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>assigned_to</element><position>12</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-23 11:56:27</sys_created_on><sys_id>dab8bf462f1553504deb577a6fa4e35d</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-23 11:56:27</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>short_description</element><position>13</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-23 11:56:27</sys_created_on><sys_id>96b8bf462f1553504deb577a6fa4e35e</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-23 11:56:27</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>description</element><position>14</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-23 11:56:27</sys_created_on><sys_id>52b8bf462f1553504deb577a6fa4e35f</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-23 11:56:27</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>u_incident_title</element><position>15</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-23 11:56:27</sys_created_on><sys_id>1eb8bf462f1553504deb577a6fa4e35f</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-23 11:56:27</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>u_incident_description</element><position>16</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-23 11:56:27</sys_created_on><sys_id>d6b8bf462f1553504deb577a6fa4e360</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-23 11:56:27</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>u_critical_service</element><position>17</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-23 11:56:27</sys_created_on><sys_id>92b8bf462f1553504deb577a6fa4e361</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-23 11:56:27</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>u_critical_justification</element><position>18</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-23 11:56:27</sys_created_on><sys_id>5eb8bf462f1553504deb577a6fa4e361</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="NULL" display_value="" name="incident" sys_domain="global" view="Default view">bf1d96e3c0a801640190725e63f8ac80</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-23 11:56:27</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption/><header>false</header><name>incident</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>fred.luddy</sys_created_by><sys_created_on>2004-07-14 19:25:13</sys_created_on><sys_domain>global</sys_domain><sys_domain_path/><sys_id>bf1d96e3c0a801640190725e63f8ac80</sys_id><sys_mod_count>0</sys_mod_count><sys_name>incident</sys_name><sys_overrides/><sys_package display_value="Incident Updates" source="com.snc.incident.updates">79f0a23108a803100a22e9371c04a48b</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_ui_section_bf1d96e3c0a801640190725e63f8ac80</sys_update_name><sys_updated_by>system_bootstrap</sys_updated_by><sys_updated_on>2004-12-13 18:05:34</sys_updated_on><sys_user/><title>true</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+<payload_hash>-667167887</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>ae7547672fd5db504deb577a6fa4e359</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2a2c2897a0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>Incident</target_name>
+<type>Form Layout</type>
+<update_domain>global</update_domain>
+<update_guid>5eb8bf460c1553507fe464e6ccd60a66</update_guid>
+<update_guid_history>5eb8bf460c1553507fe464e6ccd60a66:-667167887,20922a44a659931039804de56ae8d2e9:1831668466,faf1a604175993108949c6afcde8c392:1079909787,2aad010b04b70f50a39dc4c0307a5689:1819405520,dd91555c5bbb87105cf6e5a50c0192ca:943568885,4e71115ccebb8710948a170674e225d9:-929685979,6545c30779e38b904c13e9354d0b1d4c:-1056336484,9145cbc3dee38b90652ce93be87855b5:-1481541142</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>contract_sla_eb65477c2f511b104deb577a6fa4e302</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="contract_sla"><contract_sla action="INSERT_OR_UPDATE"><active>true</active><adv_condition_type>none</adv_condition_type><cancel_condition table="incident">priority!=1^EQ<item display_value="1 - Critical" endquery="false" field="priority" goto="false" newquery="false" operator="!=" or="false" value="1"/><item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/></cancel_condition><collection>incident</collection><condition_class/><duration>1970-01-01 04:00:00</duration><duration_type/><enable_logging>false</enable_logging><flow display_value="Default SLA flow">828f267973333300e289235f04f6a7a3</flow><name>ShopOps P1 - Resolução </name><pause_condition table="incident">state=3^EQ<item display_value="On Hold" endquery="false" field="state" goto="false" newquery="false" operator="=" or="false" value="3"/><item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/></pause_condition><relative_duration_works_on>Task record</relative_duration_works_on><reset_action>cancel</reset_action><reset_condition/><resume_condition/><retroactive>false</retroactive><retroactive_pause>true</retroactive_pause><schedule/><schedule_source>no_schedule</schedule_source><schedule_source_field/><set_start_to/><start_condition table="incident">priority=1^u_critical_service=true^active=true^EQ<item display_value="1 - Critical" endquery="false" field="priority" goto="false" newquery="false" operator="=" or="false" value="1"/><item endquery="false" field="u_critical_service" goto="false" newquery="false" operator="=" or="false" value="true"/><item endquery="false" field="active" goto="false" newquery="false" operator="=" or="false" value="true"/><item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/></start_condition><stop_condition table="incident">state=6^ORstate=7^EQ<item display_value="Resolved" endquery="false" field="state" goto="false" newquery="false" operator="=" or="false" value="6"/><item display_value="Closed" endquery="false" field="state" goto="false" newquery="false" operator="=" or="true" value="7"/><item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/></stop_condition><sys_class_name>contract_sla</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-19 11:24:56</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>eb65477c2f511b104deb577a6fa4e302</sys_id><sys_mod_count>1</sys_mod_count><sys_name>ShopOps P1 - Resolução </sys_name><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>contract_sla_eb65477c2f511b104deb577a6fa4e302</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-23 11:12:32</sys_updated_on><target>resolution</target><timezone/><timezone_source>task.caller_id.time_zone</timezone_source><type>SLA</type><vendor/><when_to_cancel>on_condition</when_to_cancel><when_to_resume>on_condition</when_to_resume><workflow/></contract_sla><sys_translated_text action="delete_multiple" query="documentkey=eb65477c2f511b104deb577a6fa4e302"/></record_update>]]></payload>
+<payload_hash>-1626505269</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>e27547672fd5db504deb577a6fa4e350</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2a29a543a0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>ShopOps P1 - Resolução </target_name>
+<type>SLA Definition</type>
+<update_domain>global</update_domain>
+<update_guid>72aee7c23ad15350d15a4f0ab01a83d1</update_guid>
+<update_guid_history>72aee7c23ad15350d15a4f0ab01a83d1:-1626505269,652bc3f427911b10024e0d985975ce76:1017121200</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_incident_u_affected_order_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="u_affected_order" label="Pedido afetado" language="en" table="incident"><sys_documentation action="INSERT_OR_UPDATE"><element>u_affected_order</element><help/><hint/><label>Pedido afetado</label><language>en</language><name>incident</name><plural>Pedido afetados</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-23 11:56:27</sys_created_on><sys_id>86b8bf462f1553504deb577a6fa4e32f</sys_id><sys_mod_count>1</sys_mod_count><sys_name>Pedido afetado</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_documentation_incident_u_affected_order_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-23 11:57:51</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>1112278425</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>e27547672fd5db504deb577a6fa4e355</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2a2c3cf360000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>Incident.Pedido afetado</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>ea093b863f1553507bbeaaccf20b42fb</update_guid>
+<update_guid_history>ea093b863f1553507bbeaaccf20b42fb:1112278425,12b8bf46ac155350927d10cac9ccdd53:-127059455</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sysrule_assignment_464dd1db2f411b104deb577a6fa4e365</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sysrule_assignment"><sysrule_assignment action="INSERT_OR_UPDATE"><active>true</active><condition table="incident">categoryINcomunicacao^EQ<item display_value="Comunicação" endquery="false" field="category" goto="false" newquery="false" operator="IN" or="false" value="comunicacao"/><item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/></condition><description/><group display_value="TI - Infraestrutura " name="TI - Infraestrutura ">4d2f81692f09d3904deb577a6fa4e329</group><match_conditions>ALL</match_conditions><name>TI-2.1 Atribuir para TI - Infraestrutura</name><order>100</order><script>/**&#13;
+* Example:&#13;
+* The following script requires personalizing the instance to add the Malware category and the Security assignment group.&#13;
+* if (current.category == "Hardware")&#13;
+*    current.assignment_group.setDisplayValue("Hardware"); &#13;
+* else if (current.category == "Software")&#13;
+*    current.assignment_group.setDisplayValue("Software");&#13;
+* else if (current.category == "Malware")&#13;
+*    current.assignment_group.setDisplayValue("Security");	&#13;
+*&#13;
+* Another Example:&#13;
+* Release Planning Example, which assigns the last person assigned to a release to the current release.&#13;
+* current.release.product.service.assigned_to;&#13;
+*/</script><sys_class_name>sysrule_assignment</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-14 11:36:44</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>464dd1db2f411b104deb577a6fa4e365</sys_id><sys_mod_count>1</sys_mod_count><sys_name>TI-2.1 Atribuir para TI - Infraestrutura</sys_name><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sysrule_assignment_464dd1db2f411b104deb577a6fa4e365</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-14 12:43:05</sys_updated_on><table>incident</table><user/></sysrule_assignment></record_update>]]></payload>
+<payload_hash>-1171834593</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>e67547672fd5db504deb577a6fa4e351</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a27493fe4e0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>TI-2.1 Atribuir para TI - Infraestrutura</target_name>
+<type>Assignment Rule</type>
+<update_domain>global</update_domain>
+<update_guid>211d651bd4051b1062917df7e9ead233</update_guid>
+<update_guid_history>211d651bd4051b1062917df7e9ead233:-1171834593,b1eddd1f41811b1061c608ade626243a:-1591449449</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_0fddf18b2f4997104deb577a6fa4e35a</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script"&gt;&lt;sys_script action="INSERT_OR_UPDATE"&gt;&lt;abort_action&gt;false&lt;/abort_action&gt;&lt;access&gt;package_private&lt;/access&gt;&lt;action_delete&gt;false&lt;/action_delete&gt;&lt;action_insert&gt;true&lt;/action_insert&gt;&lt;action_query&gt;false&lt;/action_query&gt;&lt;action_update&gt;true&lt;/action_update&gt;&lt;active&gt;true&lt;/active&gt;&lt;add_message&gt;false&lt;/add_message&gt;&lt;advanced&gt;true&lt;/advanced&gt;&lt;change_fields&gt;false&lt;/change_fields&gt;&lt;client_callable&gt;false&lt;/client_callable&gt;&lt;collection&gt;incident&lt;/collection&gt;&lt;condition/&gt;&lt;description/&gt;&lt;execute_function&gt;false&lt;/execute_function&gt;&lt;filter_condition table="incident"&gt;cmdb_ciISNOTEMPTY^EQ&lt;item endquery="false" field="cmdb_ci" goto="false" newquery="false" operator="ISNOTEMPTY" or="false" value=""/&gt;&lt;item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/&gt;&lt;/filter_condition&gt;&lt;is_rest&gt;false&lt;/is_rest&gt;&lt;message/&gt;&lt;name&gt;TI-2.1 Elevar Impact de CI crítico&lt;/name&gt;&lt;order&gt;100&lt;/order&gt;&lt;priority&gt;100&lt;/priority&gt;&lt;rest_method/&gt;&lt;rest_method_text/&gt;&lt;rest_service/&gt;&lt;rest_service_text/&gt;&lt;rest_variables/&gt;&lt;role_conditions/&gt;&lt;script&gt;&lt;![CDATA[(function executeRule(current, previous) {
+
+    current.setValue('u_critical_service', false);
+
+    if (current.cmdb_ci.nil()) {
+        return;
+    }
+
+    var critical = gs.getProperty('shopops.critical_cis', '').split(',');
+    var ciAtual = current.cmdb_ci.getDisplayValue().trim();
+
+    for (var i = 0; i &lt; critical.length; i++) {
+        if (critical[i].trim() == ciAtual) {
+            current.setValue('u_critical_service', true);
+            if (parseInt(current.getValue('impact'), 10) &gt; 1) {
+                current.setValue('impact', 1);
+                gs.addInfoMessage('Impacto elevado: serviço crítico do e-commerce.');
+            }
+            break;
+        }
+    }
+
+})(current, previous);]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-13 20:07:18&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;0fddf18b2f4997104deb577a6fa4e35a&lt;/sys_id&gt;&lt;sys_mod_count&gt;5&lt;/sys_mod_count&gt;&lt;sys_name&gt;TI-2.1 Elevar Impact de CI crítico&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_0fddf18b2f4997104deb577a6fa4e35a&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-22 23:33:51&lt;/sys_updated_on&gt;&lt;template/&gt;&lt;when&gt;before&lt;/when&gt;&lt;/sys_script&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=0fddf18b2f4997104deb577a6fa4e35a"/&gt;&lt;sys_es_latest_script action="INSERT_OR_UPDATE"&gt;&lt;id&gt;0fddf18b2f4997104deb577a6fa4e35a&lt;/id&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-13 20:07:17&lt;/sys_created_on&gt;&lt;sys_id&gt;6e290e4f2f8997104deb577a6fa4e349&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-13 20:07:17&lt;/sys_updated_on&gt;&lt;table&gt;sys_script&lt;/table&gt;&lt;use_es_latest&gt;true&lt;/use_es_latest&gt;&lt;/sys_es_latest_script&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1926593760</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>e67547672fd5db504deb577a6fa4e356</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2a01aa9210000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>TI-2.1 Elevar Impact de CI crítico</target_name>
+<type>Business Rule</type>
+<update_domain>global</update_domain>
+<update_guid>18ce0d0647511350a240ed64edf3a025</update_guid>
+<update_guid_history>18ce0d0647511350a240ed64edf3a025:-1926593760,07b53a84cfd993103e5745edda95cc74:-1222146945,f15aa20820599310a852a5911dfd75d2:487451828,d2498caf16455b10b1d0bf766e4ee572:1730807956,608bf1939d851b10b1a85b15851e604c:906566917,3e290e4fcd8997101f4446aae6b14453:2009206259</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sysrule_assignment_fe125d8a2f5113504deb577a6fa4e399</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sysrule_assignment"><sysrule_assignment action="INSERT_OR_UPDATE"><active>true</active><condition table="incident">category=logistica^subcategory=estoque_divergente^EQ<item display_value="Logística" endquery="false" field="category" goto="false" newquery="false" operator="=" or="false" value="logistica"/><item display_value="Estoque divergente" endquery="false" field="subcategory" goto="false" newquery="false" operator="=" or="false" value="estoque_divergente"/><item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/></condition><description/><group display_value="TI - Aplicações " name="TI - Aplicações ">a3fe4d292f09d3904deb577a6fa4e358</group><match_conditions>ALL</match_conditions><name>TI-2.1 Estoque </name><order>100</order><script>/**&#13;
+* Example:&#13;
+* The following script requires personalizing the instance to add the Malware category and the Security assignment group.&#13;
+* if (current.category == "Hardware")&#13;
+*    current.assignment_group.setDisplayValue("Hardware"); &#13;
+* else if (current.category == "Software")&#13;
+*    current.assignment_group.setDisplayValue("Software");&#13;
+* else if (current.category == "Malware")&#13;
+*    current.assignment_group.setDisplayValue("Security");	&#13;
+*&#13;
+* Another Example:&#13;
+* Release Planning Example, which assigns the last person assigned to a release to the current release.&#13;
+* current.release.product.service.assigned_to;&#13;
+*/</script><sys_class_name>sysrule_assignment</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-22 23:49:17</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>fe125d8a2f5113504deb577a6fa4e399</sys_id><sys_mod_count>0</sys_mod_count><sys_name>TI-2.1 Estoque </sys_name><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sysrule_assignment_fe125d8a2f5113504deb577a6fa4e399</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-22 23:49:17</sys_updated_on><table>incident</table><user/></sysrule_assignment></record_update>]]></payload>
+<payload_hash>1072773849</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>ea7547672fd5db504deb577a6fa4e352</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2a028c8e40000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>TI-2.1 Estoque </target_name>
+<type>Assignment Rule</type>
+<update_domain>global</update_domain>
+<update_guid>9e4251ca5e5113503f591e95c35414fe</update_guid>
+<update_guid_history>9e4251ca5e5113503f591e95c35414fe:1072773849</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_include_e2228a242f9d57104deb577a6fa4e3cc</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_script_include"&gt;&lt;sys_script_include action="INSERT_OR_UPDATE"&gt;&lt;access&gt;package_private&lt;/access&gt;&lt;active&gt;true&lt;/active&gt;&lt;api_name&gt;global.ShopOpsCriticalCI&lt;/api_name&gt;&lt;caller_access/&gt;&lt;client_callable&gt;true&lt;/client_callable&gt;&lt;description/&gt;&lt;mobile_callable&gt;false&lt;/mobile_callable&gt;&lt;name&gt;ShopOpsCriticalCI&lt;/name&gt;&lt;sandbox_callable&gt;false&lt;/sandbox_callable&gt;&lt;script&gt;&lt;![CDATA[var ShopOpsCriticalCI = Class.create();
+ShopOpsCriticalCI.prototype = Object.extendsObject(AbstractAjaxProcessor, {
+
+    isCritical: function() {
+        var sysId = this.getParameter('sysparm_ci_id');
+        if (!sysId) return 'false';
+
+        var ci = new GlideRecord('cmdb_ci');
+        if (!ci.get(sysId)) return 'false';
+
+        var name = ci.getValue('name');
+        var rawList = gs.getProperty('shopops.critical_cis', '').split(',');
+        var critical = [];
+
+        for (var i = 0; i &lt; rawList.length; i++) {
+            critical.push(rawList[i].trim());
+        }
+
+        if (critical.indexOf(name) &gt; -1) return 'true';
+        return 'false';
+    },
+
+    type: 'ShopOpsCriticalCI'
+});
+]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_include&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-18 12:03:13&lt;/sys_created_on&gt;&lt;sys_id&gt;e2228a242f9d57104deb577a6fa4e3cc&lt;/sys_id&gt;&lt;sys_mod_count&gt;3&lt;/sys_mod_count&gt;&lt;sys_name&gt;ShopOpsCriticalCI&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_include_e2228a242f9d57104deb577a6fa4e3cc&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-19 01:46:26&lt;/sys_updated_on&gt;&lt;/sys_script_include&gt;&lt;sys_es_latest_script action="INSERT_OR_UPDATE"&gt;&lt;id&gt;e2228a242f9d57104deb577a6fa4e3cc&lt;/id&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-18 12:03:12&lt;/sys_created_on&gt;&lt;sys_id&gt;185a06a02f9d57104deb577a6fa4e358&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-18 12:03:12&lt;/sys_updated_on&gt;&lt;table&gt;sys_script_include&lt;/table&gt;&lt;use_es_latest&gt;true&lt;/use_es_latest&gt;&lt;/sys_es_latest_script&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1409587560</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>ea7547672fd5db504deb577a6fa4e357</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28bfa9ba20000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table/>
+<target_name>ShopOpsCriticalCI</target_name>
+<type>Script Include</type>
+<update_domain>global</update_domain>
+<update_guid>1bb68d780bd1d710462ee99a7b4767cc</update_guid>
+<update_guid_history>1bb68d780bd1d710462ee99a7b4767cc:1409587560,12fe8aa87cdd571061ce08d9a6958225:859894384,741e42689bdd57102e007e36c4871e29:-760108698,a45a8aa012dd5710dd2827611832d740:1617912357</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_incident_category</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="category" table="incident"><active>true</active><array>false</array><attributes>edge_encryption_enabled=true</attributes><audit>false</audit><calculation/><choice>1</choice><choice_field/><choice_table/><column_label>Category</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>category</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>incident</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>system</sys_created_by><sys_created_on>2026-04-30 07:38:15</sys_created_on><sys_id>74dcd2f5086403100a22e9371c04a427</sys_id><sys_name>Category</sys_name><sys_package display_value="Incident" source="com.snc.incident">38dc92f5086403100a22e9371c04a482</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_dictionary_incident_category</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-12 23:51:21</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>2079165795</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>ee7547672fd5db504deb577a6fa4e353</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a26cab180d0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>Incident.Category</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>03d275f2b40d17103b02d02030855226</update_guid>
+<update_guid_history>03d275f2b40d17103b02d02030855226:2079165795,c3d235f2530d17105e9d5745a9be1cf3:1379043755</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_policy_action_c1f972cc2fd993104deb577a6fa4e302</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action"><sys_ui_policy_action action="INSERT_OR_UPDATE"><cleared>false</cleared><disabled>ignore</disabled><field>u_critical_justification</field><field_message/><field_message_type>none</field_message_type><mandatory>true</mandatory><sys_class_name>sys_ui_policy_action</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-17 02:14:49</sys_created_on><sys_id>c1f972cc2fd993104deb577a6fa4e302</sys_id><sys_mod_count>0</sys_mod_count><sys_name>u_critical_justification</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_ui_policy_action_c1f972cc2fd993104deb577a6fa4e302</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-17 02:14:49</sys_updated_on><table>incident</table><ui_policy display_value="Justificativa obrigatória quando serviço crítico">07d7b6c82fd993104deb577a6fa4e349</ui_policy><value/><value_action>ignore</value_action><visible>ignore</visible></sys_ui_policy_action><sys_translated_text action="delete_multiple" query="documentkey=c1f972cc2fd993104deb577a6fa4e302"/></record_update>]]></payload>
+<payload_hash>70924874</payload_hash>
+<remote_update_set display_value="TI-2.1 - Incident config">e67547672fd5db504deb577a6fa4e34e</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-28 00:03:27</sys_created_on>
+<sys_id>ee7547672fd5db504deb577a6fa4e358</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a281c7e17c0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-28 00:03:27</sys_updated_on>
+<table>incident</table>
+<target_name>u_critical_justification</target_name>
+<type>UI Policy Action</type>
+<update_domain>global</update_domain>
+<update_guid>ff0ab2cce6d99310fc1b0bef4d5ee8aa</update_guid>
+<update_guid_history>ff0ab2cce6d99310fc1b0bef4d5ee8aa:70924874</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+</unload>
